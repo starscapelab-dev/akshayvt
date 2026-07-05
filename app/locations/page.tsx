@@ -15,6 +15,21 @@ export const metadata: Metadata = {
     title: "Locations | Freelance Web Developer | Akshay V T",
     description:
       "Web development for businesses in UAE, India, Australia, Qatar, Saudi Arabia & worldwide.",
+    url: "https://www.akshayvt.com/locations",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Locations - Akshay V T Freelance Web Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Locations | Freelance Web Developer | Akshay V T",
+    description: "Web development for businesses in UAE, India, Australia, Qatar, Saudi Arabia & worldwide.",
+    images: ["/opengraph-image"],
   },
   alternates: {
     canonical: "/locations",

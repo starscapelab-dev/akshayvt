@@ -5,9 +5,33 @@ import { PageHero } from "@/components/PageHero";
 import { Glass } from "@/components/Glass";
 import { Button } from "@/components/Button";
 
-export const metadata = {
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
   title: "Freelance Web Developer in India | React & Next.js Expert | Akshay V T",
   description: "Freelance web developer serving India, Asia & worldwide. 6+ years building fast websites for Indian startups, businesses & entrepreneurs. Free consultation.",
+  openGraph: {
+    title: "Freelance Web Developer in India | Akshay V T",
+    description: "Fast websites for Indian startups, businesses & entrepreneurs. 6+ years experience. Free consultation.",
+    url: "https://www.akshayvt.com/freelance-web-developer-india",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Freelance Web Developer in India - Akshay V T",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Freelance Web Developer in India | Akshay V T",
+    description: "Fast websites for Indian startups, businesses & entrepreneurs. 6+ years experience.",
+    images: ["/opengraph-image"],
+  },
+  alternates: {
+    canonical: "/freelance-web-developer-india",
+  },
 };
 
 export default function IndiaPage() {

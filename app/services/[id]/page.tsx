@@ -5,11 +5,47 @@ import { Glass } from "@/components/Glass";
 import { Chip } from "@/components/Chip";
 import { Button } from "@/components/Button";
 import { serviceDetails, defaultServiceDetail } from "@/data/serviceDetails";
+import type { Metadata } from "next";
 
 // Use dynamic rendering instead of static generation to avoid build memory issues
 export const dynamic = 'force-dynamic';
 
-export default function ServiceDetailPage({ params }: { params: { id: string } }) {
+interface Props {
+  params: { id: string };
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const service = serviceDetails[params.id] || defaultServiceDetail;
+
+  return {
+    title: service.title,
+    description: service.description,
+    openGraph: {
+      title: `${service.title} | Akshay V T`,
+      description: service.tagline,
+      url: `https://www.akshayvt.com/services/${params.id}`,
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: `${service.title} - Akshay V T`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.title} | Akshay V T`,
+      description: service.tagline,
+      images: ["/opengraph-image"],
+    },
+    alternates: {
+      canonical: `/services/${params.id}`,
+    },
+  };
+}
+
+export default function ServiceDetailPage({ params }: Props) {
   // Get service details or use default template
   const service = serviceDetails[params.id] || defaultServiceDetail;
 

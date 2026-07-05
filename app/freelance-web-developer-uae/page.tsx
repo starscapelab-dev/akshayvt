@@ -6,9 +6,33 @@ import { Glass } from "@/components/Glass";
 import { Button } from "@/components/Button";
 import { services } from "@/data/services";
 
-export const metadata = {
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
   title: "Freelance Web Developer in UAE | React & Next.js Expert | Akshay V T",
   description: "Trusted freelance web developer serving UAE, Dubai, Abu Dhabi & Sharjah. Fast, SEO-optimized websites for UAE businesses. 6+ years experience. Free consultation.",
+  openGraph: {
+    title: "Freelance Web Developer in UAE | Akshay V T",
+    description: "Fast, SEO-optimized websites for UAE businesses. Dubai, Abu Dhabi & Sharjah. 6+ years experience.",
+    url: "https://www.akshayvt.com/freelance-web-developer-uae",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Freelance Web Developer in UAE - Akshay V T",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Freelance Web Developer in UAE | Akshay V T",
+    description: "Fast, SEO-optimized websites for UAE businesses. Dubai, Abu Dhabi & Sharjah.",
+    images: ["/opengraph-image"],
+  },
+  alternates: {
+    canonical: "/freelance-web-developer-uae",
+  },
 };
 
 export default function UAEPage() {

@@ -5,9 +5,33 @@ import { PageHero } from "@/components/PageHero";
 import { Glass } from "@/components/Glass";
 import { Button } from "@/components/Button";
 
-export const metadata = {
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
   title: "Freelance Web Developer in Kerala | React & Next.js Expert | Akshay V T",
   description: "Freelance web developer based in Kerala, India. 6+ years building fast, SEO-optimized websites for Kerala businesses and Gulf NRI entrepreneurs. Free consultation.",
+  openGraph: {
+    title: "Freelance Web Developer in Kerala | Akshay V T",
+    description: "Fast, SEO-optimized websites for Kerala businesses and Gulf NRI entrepreneurs. 6+ years experience.",
+    url: "https://www.akshayvt.com/freelance-web-developer-kerala",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Freelance Web Developer in Kerala - Akshay V T",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Freelance Web Developer in Kerala | Akshay V T",
+    description: "Fast, SEO-optimized websites for Kerala businesses and Gulf NRI entrepreneurs.",
+    images: ["/opengraph-image"],
+  },
+  alternates: {
+    canonical: "/freelance-web-developer-kerala",
+  },
 };
 
 export default function KeralaPage() {

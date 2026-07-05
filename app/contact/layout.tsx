@@ -8,7 +8,21 @@ export const metadata: Metadata = {
     title: "Contact | Akshay V T | Freelance Web Developer",
     description:
       "Free consultation. Reply within 24h. Let's discuss your web project.",
-    url: "https://akshayvt.com/contact",
+    url: "https://www.akshayvt.com/contact",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Contact Akshay V T - Freelance Web Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact | Akshay V T | Freelance Web Developer",
+    description: "Free consultation. Reply within 24h. Let's discuss your web project.",
+    images: ["/opengraph-image"],
   },
   alternates: {
     canonical: "/contact",

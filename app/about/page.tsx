@@ -13,7 +13,21 @@ export const metadata: Metadata = {
     title: "About Akshay V T | Freelance Web Developer",
     description:
       "6+ years building websites. Based in Kerala, serving Dubai, Sydney & worldwide.",
-    url: "https://akshayvt.com/about",
+    url: "https://www.akshayvt.com/about",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Akshay V T - Freelance Web Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Akshay V T | Freelance Web Developer",
+    description: "6+ years building websites. Based in Kerala, serving Dubai, Sydney & worldwide.",
+    images: ["/opengraph-image"],
   },
   alternates: {
     canonical: "/about",

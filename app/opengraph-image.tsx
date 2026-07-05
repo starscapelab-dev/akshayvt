@@ -55,10 +55,11 @@ export default async function Image() {
             <span
               style={{
                 color: "rgba(255,255,255,0.6)",
-                fontSize: "16px",
-                fontFamily: "system-ui",
-                letterSpacing: "0.15em",
+                fontSize: "14px",
+                fontFamily: "'DM Sans', system-ui, sans-serif",
+                letterSpacing: "0.2em",
                 textTransform: "uppercase",
+                fontWeight: 500,
               }}
             >
               Freelance Web Developer
@@ -69,12 +70,13 @@ export default async function Image() {
           <h1
             style={{
               fontSize: "72px",
-              fontWeight: 400,
+              fontWeight: 500,
               color: "white",
               margin: "0 0 16px 0",
-              fontFamily: "Georgia, serif",
+              fontFamily: "'Playfair Display', Georgia, serif",
               textAlign: "center",
               lineHeight: 1.1,
+              letterSpacing: "-0.02em",
             }}
           >
             Akshay V T
@@ -83,12 +85,13 @@ export default async function Image() {
           {/* Tagline */}
           <p
             style={{
-              fontSize: "28px",
+              fontSize: "26px",
               color: "rgba(255,255,255,0.7)",
               margin: 0,
-              fontFamily: "system-ui",
+              fontFamily: "'DM Sans', system-ui, sans-serif",
               textAlign: "center",
               maxWidth: "800px",
+              fontWeight: 400,
             }}
           >
             React & Next.js Expert | 6+ Years | Dubai, Kerala, Canada & Worldwide
@@ -113,7 +116,8 @@ export default async function Image() {
                     border: "1px solid rgba(255,255,255,0.12)",
                     color: "rgba(255,255,255,0.8)",
                     fontSize: "14px",
-                    fontFamily: "system-ui",
+                    fontFamily: "'DM Sans', system-ui, sans-serif",
+                    fontWeight: 500,
                   }}
                 >
                   {service}
@@ -128,7 +132,9 @@ export default async function Image() {
               fontSize: "18px",
               color: "#6FA8FF",
               marginTop: "48px",
-              fontFamily: "system-ui",
+              fontFamily: "'DM Sans', system-ui, sans-serif",
+              fontWeight: 500,
+              letterSpacing: "0.02em",
             }}
           >
             www.akshayvt.com

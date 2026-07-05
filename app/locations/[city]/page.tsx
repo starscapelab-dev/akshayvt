@@ -28,7 +28,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `Freelance Web Developer in ${location.city} | Akshay V T`,
       description: location.tagline,
-      images: [location.heroImage],
+      url: `https://www.akshayvt.com/locations/${location.slug}`,
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: `Web Developer in ${location.city} - Akshay V T`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `Freelance Web Developer in ${location.city} | Akshay V T`,
+      description: location.tagline,
+      images: ["/opengraph-image"],
+    },
+    alternates: {
+      canonical: `/locations/${location.slug}`,
     },
   };
 }

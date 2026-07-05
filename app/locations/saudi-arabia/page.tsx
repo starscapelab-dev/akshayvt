@@ -15,7 +15,24 @@ export const metadata: Metadata = {
     title: "Freelance Web Developer in Saudi Arabia | Akshay V T",
     description:
       "Professional web development for Saudi Arabian businesses. React, Next.js, bilingual Arabic-English sites.",
-    images: ["https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?auto=format&fit=crop&w=2400&q=80"],
+    url: "https://www.akshayvt.com/locations/saudi-arabia",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Web Developer in Saudi Arabia - Akshay V T",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Freelance Web Developer in Saudi Arabia | Akshay V T",
+    description: "Professional web development for Saudi Arabian businesses. React, Next.js, bilingual Arabic-English sites.",
+    images: ["/opengraph-image"],
+  },
+  alternates: {
+    canonical: "/locations/saudi-arabia",
   },
 };
 

@@ -8,9 +8,13 @@ export function Footer() {
       <div className="container">
         <div className="grid grid-cols-[1.6fr_.8fr_.8fr_.8fr_1fr] gap-10 max-[900px]:gap-8 max-[600px]:gap-6 mb-[60px] max-[600px]:mb-10 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
           <div className="max-[900px]:col-span-2 max-[560px]:col-span-1">
-            <div className="serif text-[34px] max-[600px]:text-[28px] tracking-tight leading-none mb-3">
-              Akshay&nbsp;<em className="italic text-accent">V&nbsp;T</em>
-            </div>
+            <a href="/" className="inline-block mb-4">
+              <img
+                src="/logo.png"
+                alt="Akshay V T"
+                className="h-10 max-[600px]:h-9 w-auto object-contain brightness-0 invert"
+              />
+            </a>
             <p className="text-ink-2 text-[14.5px] max-[600px]:text-[13px] leading-[1.6] max-w-[36ch]">
               A freelance web developer with 6+ years building React &amp; Next.js sites for
               clients in UAE, India and worldwide.

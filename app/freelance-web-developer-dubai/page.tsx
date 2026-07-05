@@ -8,10 +8,34 @@ import { services } from "@/data/services";
 import { faqs } from "@/data/faq";
 import { Chip } from "@/components/Chip";
 
-export const metadata = {
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
   title: "Freelance Web Developer in Dubai | React & Next.js Expert | Akshay V T",
   description: "Looking for a trusted freelance web developer in Dubai? Akshay V T builds fast, SEO-optimized websites for Dubai businesses. 6+ years experience. Free consultation.",
-  keywords: "web developer Dubai, freelance developer UAE, Next.js developer Dubai, React developer Dubai"
+  keywords: "web developer Dubai, freelance developer UAE, Next.js developer Dubai, React developer Dubai",
+  openGraph: {
+    title: "Freelance Web Developer in Dubai | Akshay V T",
+    description: "Fast, SEO-optimized websites for Dubai businesses. 6+ years experience. Free consultation.",
+    url: "https://www.akshayvt.com/freelance-web-developer-dubai",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Freelance Web Developer in Dubai - Akshay V T",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Freelance Web Developer in Dubai | Akshay V T",
+    description: "Fast, SEO-optimized websites for Dubai businesses. 6+ years experience.",
+    images: ["/opengraph-image"],
+  },
+  alternates: {
+    canonical: "/freelance-web-developer-dubai",
+  },
 };
 
 export default function DubaiPage() {

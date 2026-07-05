@@ -9,57 +9,71 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#06070A",
-        "bg-2": "#0B0D14",
+        // Backgrounds - refined dark palette
+        bg: "#050506",
+        "bg-2": "#0A0B0D",
+        "bg-3": "#111215",
+
+        // Text hierarchy
         ink: "#F4F6FB",
-        "ink-2": "#C8CEDB",
-        muted: "#8089A0",
-        "muted-2": "#5A6478",
+        "ink-2": "#9CA3AF",
+        muted: "#6B7280",
+        "muted-2": "#4B5563",
+
+        // Single accent - used sparingly
         accent: "#6FA8FF",
+
+        // Functional colors only
+        whatsapp: "#25D366",
+        success: "#22C55E",
+
+        // Legacy - keeping for gradual migration but prefer not to use
         "accent-2": "#B69BFF",
         warm: "#F4C58C",
         green: "#42E47A",
-        whatsapp: "#25D366",
       },
       fontFamily: {
-        sans: ["var(--font-geist)", "system-ui", "-apple-system", "sans-serif"],
-        serif: ["var(--font-newsreader)", "Times New Roman", "serif"],
-        mono: ["var(--font-geist-mono)", "ui-monospace", "monospace"],
+        sans: ["var(--font-dm-sans)", "system-ui", "-apple-system", "sans-serif"],
+        serif: ["var(--font-playfair)", "Georgia", "serif"],
+        mono: ["var(--font-jetbrains-mono)", "ui-monospace", "monospace"],
       },
       borderRadius: {
-        DEFAULT: "22px",
-        sm: "14px",
-        lg: "28px",
+        DEFAULT: "16px",
+        sm: "12px",
+        lg: "24px",
+        xl: "32px",
         pill: "999px",
       },
       spacing: {
         pad: "clamp(20px, 4vw, 56px)",
-        "section-pad": "clamp(72px, 8.5vw, 128px)",
+        "section": "clamp(80px, 10vw, 140px)",
+        "section-lg": "clamp(100px, 12vw, 180px)",
       },
       boxShadow: {
-        glass:
-          "0 1px 0 rgba(255,255,255,.18) inset, 0 0 0 1px rgba(255,255,255,.04) inset, 0 24px 60px -20px rgba(0,0,0,.55), 0 8px 24px -8px rgba(0,0,0,.4)",
-        "glass-hover":
-          "0 1px 0 rgba(255,255,255,.22) inset, 0 0 0 1px rgba(255,255,255,.08) inset, 0 32px 80px -20px rgba(0,0,0,.65), 0 12px 32px -8px rgba(0,0,0,.5), 0 0 40px -10px rgba(111,168,255,.15)",
-        "btn-primary":
-          "0 12px 30px -10px rgba(111,168,255,.4), 0 0 0 1px rgba(255,255,255,.4) inset, 0 -6px 16px rgba(111,168,255,.15) inset",
-        "btn-primary-hover":
-          "0 16px 36px -10px rgba(111,168,255,.55), 0 0 0 1px rgba(255,255,255,.5) inset",
-        "btn-whatsapp":
-          "0 16px 40px -10px rgba(37,211,102,.5), 0 0 0 1px rgba(255,255,255,.25) inset",
-        "brand-mark":
-          "0 0 0 1px rgba(255,255,255,.25) inset, 0 6px 14px -4px rgba(111,168,255,.5)",
-        nav: "0 1px 0 rgba(255,255,255,.10) inset, 0 16px 40px -16px rgba(0,0,0,.6)",
+        // Simplified shadow system
+        subtle: "0 1px 2px rgba(0,0,0,0.4)",
+        card: "0 4px 24px -8px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.06)",
+        "card-hover": "0 8px 40px -12px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.1)",
+        glow: "0 0 60px -20px rgba(111,168,255,0.3)",
+
+        // Legacy - keeping for components that still use these
+        glass: "0 1px 0 rgba(255,255,255,.08) inset, 0 0 0 1px rgba(255,255,255,.04) inset, 0 16px 40px -16px rgba(0,0,0,.5)",
+        "glass-hover": "0 1px 0 rgba(255,255,255,.12) inset, 0 0 0 1px rgba(255,255,255,.08) inset, 0 24px 60px -20px rgba(0,0,0,.6)",
+        "btn-primary": "0 8px 24px -8px rgba(111,168,255,.4)",
+        "btn-primary-hover": "0 12px 32px -8px rgba(111,168,255,.5)",
+        "btn-whatsapp": "0 8px 24px -8px rgba(37,211,102,.4)",
+        "brand-mark": "0 0 0 1px rgba(255,255,255,.15) inset",
+        nav: "0 1px 0 rgba(255,255,255,.06) inset, 0 8px 32px -12px rgba(0,0,0,.5)",
       },
       backdropBlur: {
-        glass: "22px",
+        glass: "20px",
       },
       backdropSaturate: {
-        glass: "160%",
+        glass: "150%",
       },
       maxWidth: {
-        container: "1280px",
-        "container-narrow": "820px",
+        container: "1200px",
+        "container-narrow": "800px",
       },
     },
   },

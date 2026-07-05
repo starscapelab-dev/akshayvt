@@ -2,13 +2,11 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { Button } from "@/components/Button";
-import { Glass } from "@/components/Glass";
-import { Chip } from "@/components/Chip";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FAQAccordion } from "@/components/FAQAccordion";
-import { HeroBackground } from "@/components/HeroBackground";
 import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 import { ObfuscatedEmail } from "@/components/ObfuscatedEmail";
+import { ContactForm } from "@/components/ContactForm";
 import { services } from "@/data/services";
 import { projects } from "@/data/projects";
 import { faqs } from "@/data/faq";
@@ -68,211 +66,99 @@ export default function HomePage() {
       {/* Hero Section */}
       <header
         id="top"
-        className="relative min-h-[100vh] max-[900px]:min-h-[100vh] pt-[140px] max-[900px]:pt-[120px] max-[600px]:pt-[100px] pb-24 max-[600px]:pb-12 overflow-hidden isolate"
+        className="relative min-h-screen flex flex-col justify-center pt-24 pb-20 max-[600px]:pt-20 max-[600px]:pb-16 overflow-hidden"
       >
-        {/* Sticky parallax background with scroll-based scale effect */}
-        <HeroBackground imageUrl="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=2400&q=80" />
+        {/* Gradient mesh background */}
+        <div className="absolute inset-0 bg-bg" />
+        <div
+          className="absolute inset-0 opacity-60"
+          style={{
+            background: `
+              radial-gradient(ellipse 80% 60% at 50% 40%, rgba(111,168,255,0.12), transparent 50%),
+              radial-gradient(ellipse 60% 40% at 70% 60%, rgba(111,168,255,0.06), transparent 40%),
+              radial-gradient(ellipse 50% 50% at 20% 80%, rgba(111,168,255,0.04), transparent 40%)
+            `
+          }}
+        />
 
-        {/* Dark blue overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(10,20,50,0.75)] via-[rgba(10,20,50,0.65)] to-[rgba(6,7,10,0.85)] z-0 pointer-events-none" />
+        {/* Subtle grid overlay */}
+        <div
+          className="absolute inset-0 opacity-[0.02]"
+          style={{
+            backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
+            backgroundSize: '60px 60px'
+          }}
+        />
 
-        <div className="container">
-          <div className="relative grid grid-cols-[1.15fr_.85fr] gap-10 max-[900px]:gap-8 items-end max-[1000px]:grid-cols-1 max-[600px]:text-center ">
-            {/* Left column */}
-            <div className="max-[600px]:flex max-[600px]:flex-col max-[600px]:items-center py-14">
-              {/* Eyebrow pill */}
-              <div className="inline-flex items-center gap-2 max-[480px]:gap-1.5 px-4 max-[480px]:px-3 py-[10px] max-[480px]:py-2 rounded-pill bg-gradient-to-b from-white/12 to-white/5 backdrop-blur-[16px] border border-white/12 shadow-[0_4px_24px_-8px_rgba(0,0,0,0.4)] mono text-[11.5px] max-[480px]:text-[10px] tracking-[.12em] text-ink-2 uppercase mb-7 max-[600px]:mb-6">
-                <span className="w-2 h-2 max-[480px]:w-1.5 max-[480px]:h-1.5 rounded-full bg-green shadow-[0_0_12px_#42E47A] animate-pulse flex-shrink-0" />
-                <span className="max-[480px]:hidden">Now booking · April / May</span>
-                <span className="hidden max-[480px]:inline">Available Now</span>
-              </div>
-
-              {/* Hero headline */}
-              <h1 className="serif font-normal text-[clamp(38px,8vw,108px)] max-[480px]:text-[36px] leading-[.96] max-[600px]:leading-[1.02] tracking-[-.024em] mb-[26px] max-[600px]:mb-6 balance animate-fadeInUp">
-                Your website,
-                <br className="max-[600px]:hidden" />
-                <span className="max-[600px]:hidden"> </span>
-                <em className="italic bg-gradient-to-r from-[#B69BFF] via-[#6FA8FF] to-[#F4C58C] bg-clip-text text-transparent animate-gradient bg-[length:200%_200%]">
-                  built right.
-                </em>
-                <br />
-                <span className="relative whitespace-nowrap after:absolute after:left-0 after:right-0 after:bottom-[.08em] after:h-[.06em] after:bg-current after:opacity-25 after:rounded-pill">
-                  Fixed&nbsp;fast.
-                </span>
-              </h1>
-
-              {/* Lede */}
-              <p className="text-[clamp(15px,1.6vw,21px)] max-[480px]:text-[15px] leading-[1.55] max-[600px]:leading-[1.6] text-ink-2 max-w-[56ch] max-[600px]:max-w-[44ch] mb-9 max-[600px]:mb-7 pretty">
-                I'm a freelance web developer and consultant with <b className="text-ink">6+ years</b> shipping
-                React &amp; Next.js sites for small businesses, founders, and Gulf NRIs. Talk to
-                the person building your site — not an account manager.
-              </p>
-
-              {/* CTAs */}
-              <div className="flex gap-3 flex-wrap max-[600px]:justify-center max-[480px]:flex-col max-[480px]:gap-2.5 max-[480px]:w-full max-[480px]:px-2 mb-12 max-[600px]:mb-8 pb-16">
-                <a
-                  href="https://wa.me/919746220043?text=Hi%20Akshay,%20I'm%20interested%20in%20your%20web%20development%20services."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-[10px] max-[480px]:gap-2 rounded-pill border border-transparent font-medium tracking-tight whitespace-nowrap transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] relative overflow-hidden active:scale-[0.97] px-[22px] max-[480px]:px-5 py-[14px] max-[480px]:py-3.5 text-[15px] max-[480px]:text-[14px] max-[480px]:w-full bg-whatsapp text-[#00220C] shadow-[0_8px_24px_-6px_rgba(37,211,102,0.5)] hover:shadow-[0_12px_32px_-6px_rgba(37,211,102,0.6)] hover:-translate-y-[3px] hover:scale-[1.02]"
-                >
-                  <MessageCircle className="w-[18px] h-[18px] max-[480px]:w-4 max-[480px]:h-4" />
-                  Chat on WhatsApp
-                </a>
-                <a href="#projects" className="inline-flex items-center justify-center gap-[10px] max-[480px]:gap-2 rounded-pill border font-medium tracking-tight whitespace-nowrap transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] relative overflow-hidden active:scale-[0.97] px-[22px] max-[480px]:px-5 py-[14px] max-[480px]:py-3.5 text-[15px] max-[480px]:text-[14px] max-[480px]:w-full bg-gradient-to-b from-white/10 to-white/4 backdrop-blur-[14px] backdrop-saturate-[160%] text-ink border-white/16 shadow-[0_1px_0_rgba(255,255,255,.16)_inset] hover:bg-gradient-to-b hover:from-white/20 hover:to-white/8 hover:-translate-y-[3px] hover:border-white/25">
-                  See My Work
-                </a>
-              </div>
-
-              {/* Trust stats */}
-              <Glass className="grid grid-cols-4 max-[600px]:grid-cols-4 gap-5 max-[600px]:gap-4 max-[480px]:gap-3 p-6 max-[600px]:p-5 max-[480px]:p-4 !bg-[rgba(10,12,20,0.92)] backdrop-blur-xl shadow-[0_8px_32px_-8px_rgba(0,0,0,0.5)]">
-                <div className="flex flex-col max-[600px]:items-center gap-1">
-                  <span className="serif text-[32px] max-[600px]:text-[28px] max-[480px]:text-[26px] leading-none tracking-tight text-ink">6+</span>
-                  <span className="text-[11px] max-[480px]:text-[10px] text-muted leading-[1.35] max-[600px]:text-center">
-                    Years building
-                  </span>
-                </div>
-                <div className="flex flex-col max-[600px]:items-center gap-1">
-                  <span className="serif text-[32px] max-[600px]:text-[28px] max-[480px]:text-[26px] leading-none tracking-tight text-ink">50+</span>
-                  <span className="text-[11px] max-[480px]:text-[10px] text-muted leading-[1.35] max-[600px]:text-center">
-                    Projects shipped
-                  </span>
-                </div>
-                <div className="flex flex-col max-[600px]:items-center gap-1">
-                  <span className="serif text-[32px] max-[600px]:text-[28px] max-[480px]:text-[26px] leading-none tracking-tight text-ink">5</span>
-                  <span className="text-[11px] max-[480px]:text-[10px] text-muted leading-[1.35] max-[600px]:text-center">
-                    Countries
-                  </span>
-                </div>
-                <div className="flex flex-col max-[600px]:items-center gap-1">
-                  <span className="serif text-[32px] max-[600px]:text-[28px] max-[480px]:text-[26px] leading-none tracking-tight text-accent">&lt;24h</span>
-                  <span className="text-[11px] max-[480px]:text-[10px] text-muted leading-[1.35] max-[600px]:text-center">
-                    Response time
-                  </span>
-                </div>
-              </Glass>
+        <div className="container relative z-10">
+          <div className="max-w-3xl mx-auto text-center">
+            {/* Availability badge - subtle */}
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.06] mb-8 max-[600px]:mb-6">
+              <span className="w-1.5 h-1.5 rounded-full bg-success animate-pulse" />
+              <span className="text-[13px] text-muted">Available for projects</span>
             </div>
 
-            {/* Right column - Card cluster */}
-            <div className="relative grid gap-[18px] max-[1000px]:gap-4 max-[1000px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:mt-4">
-              {/* Profile card */}
-              <Glass className="p-[22px] max-[600px]:p-5 max-[480px]:p-4 !bg-[rgba(10,12,20,0.92)] backdrop-blur-xl shadow-[0_8px_32px_-8px_rgba(0,0,0,0.5)]">
-                <div className="flex items-center gap-[14px] max-[480px]:gap-3">
-                  <div className="relative w-[54px] h-[54px] max-[600px]:w-12 max-[600px]:h-12 max-[480px]:w-11 max-[480px]:h-11 rounded-full bg-[radial-gradient(120%_100%_at_30%_20%,#ffffff_0%,transparent_30%),linear-gradient(135deg,#2B3046_0%,#0F121C_100%)] border border-white/18 flex-none overflow-hidden">
-                    <div className="absolute inset-0 grid place-items-center serif text-[22px] max-[600px]:text-[20px] max-[480px]:text-[18px] italic text-white/85">
-                      AV
-                    </div>
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <h3 className="m-0 text-[17px] max-[600px]:text-[16px] max-[480px]:text-[15px] font-medium tracking-tight">Akshay V T</h3>
-                    <div className="text-[12.5px] max-[480px]:text-[11px] text-muted mt-[2px]">
-                      Freelance Developer · Kerala 🇮🇳
-                    </div>
-                  </div>
-                  <div className="ml-auto text-right">
-                    <div className="mono text-[11px] max-[480px]:text-[10px] text-muted tracking-wide">RATING</div>
-                    <div className="serif text-[22px] max-[600px]:text-[20px] max-[480px]:text-[18px]">
-                      4.9 <span className="text-warm text-sm max-[480px]:text-xs">★★★★★</span>
-                    </div>
-                  </div>
-                </div>
+            {/* Hero headline - single focal point */}
+            <h1 className="serif font-medium text-[clamp(36px,6vw,64px)] leading-[1.12] tracking-[-0.02em] mb-6">
+              Premium websites<br />
+              <span className="text-ink-2">for ambitious brands.</span>
+            </h1>
 
-                <div className="flex flex-wrap gap-[6px] max-[480px]:gap-1.5 mt-[18px] max-[600px]:mt-4 max-[480px]:mt-3 max-[600px]:justify-center">
-                  <Chip>React</Chip>
-                  <Chip>Next.js</Chip>
-                  <Chip>TypeScript</Chip>
-                  <Chip>Tailwind</Chip>
-                  <Chip>Node</Chip>
-                  <Chip>SEO</Chip>
-                </div>
+            {/* Lede - cleaner */}
+            <p className="text-[clamp(16px,1.8vw,20px)] leading-relaxed text-ink-2 max-w-xl mx-auto mb-10">
+              Freelance web developer with <span className="text-ink">6+ years</span> shipping
+              React & Next.js sites. Talk to the person building your site — not an account manager.
+            </p>
 
-                <div className="mt-5 max-[600px]:mt-4 max-[480px]:mt-3 pt-[18px] max-[600px]:pt-4 max-[480px]:pt-3 border-t border-dashed border-white/10 flex items-center justify-between gap-[10px]">
-                  <span className="text-xs max-[480px]:text-[10px] text-muted">Last reply</span>
-                  <span className="text-[13px] max-[480px]:text-[11px] text-[#BFEFCB] mono">● online · 4 min ago</span>
-                </div>
-              </Glass>
+            {/* CTAs - clear hierarchy */}
+            <div className="flex gap-4 justify-center flex-wrap max-[480px]:flex-col max-[480px]:px-4 mb-16">
+              <a
+                href="https://wa.me/919746220043?text=Hi%20Akshay,%20I'm%20interested%20in%20your%20web%20development%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-white text-bg font-medium text-[15px] transition-all duration-300 hover:shadow-[0_8px_30px_-8px_rgba(255,255,255,0.3)] hover:-translate-y-0.5"
+              >
+                <MessageCircle className="w-[18px] h-[18px]" />
+                Start a conversation
+              </a>
+              <a
+                href="#projects"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-white/10 text-ink-2 font-medium text-[15px] transition-all duration-300 hover:bg-white/[0.03] hover:border-white/20 hover:text-ink"
+              >
+                View my work
+              </a>
+            </div>
 
-              {/* Code snippet card */}
-              <Glass className="p-[18px] max-[480px]:p-3 px-5 max-[480px]:px-3 mono text-xs max-[480px]:text-[10px] text-ink-2 leading-[1.7] max-[600px]:hidden !bg-[rgba(10,12,20,0.88)] backdrop-blur-xl">
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">01</span>
-                  <span>
-                    <span className="text-[#B69BFF]">export const</span>{" "}
-                    <span className="text-accent">project</span> = {"{"}
-                  </span>
-                </div>
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">02</span>
-                  <span>
-                    &nbsp;&nbsp;client: <span className="text-warm">"You"</span>,
-                  </span>
-                </div>
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">03</span>
-                  <span>
-                    &nbsp;&nbsp;stack:&nbsp;{" "}
-                    <span className="text-warm">["Next.js", "Tailwind"]</span>,
-                  </span>
-                </div>
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">04</span>
-                  <span>
-                    &nbsp;&nbsp;delivery: <span className="text-warm">"5–10 days"</span>,
-                  </span>
-                </div>
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">05</span>
-                  <span>
-                    &nbsp;&nbsp;support:&nbsp; <span className="text-accent">always</span>,{" "}
-                    <span className="text-muted italic">// I don't disappear</span>
-                  </span>
-                </div>
-                <div className="flex gap-[14px]">
-                  <span className="text-muted-2">06</span>
-                  <span>{"};"};</span>
-                </div>
-              </Glass>
+            {/* Stats - inline, minimal */}
+            <div className="flex items-center justify-center gap-8 max-[600px]:gap-6 text-[14px] max-[480px]:text-[13px] text-muted flex-wrap">
+              <span><span className="text-ink font-medium">6+</span> years</span>
+              <span className="w-1 h-1 rounded-full bg-white/20" />
+              <span><span className="text-ink font-medium">50+</span> projects</span>
+              <span className="w-1 h-1 rounded-full bg-white/20" />
+              <span><span className="text-ink font-medium">5</span> countries</span>
+              <span className="w-1 h-1 rounded-full bg-white/20 max-[480px]:hidden" />
+              <span className="max-[480px]:hidden"><span className="text-accent font-medium">&lt;24h</span> response</span>
             </div>
           </div>
 
-          {/* City marquee */}
-          <div className="mt-20 max-[900px]:mt-14 max-[600px]:mt-10 relative">
-            <div className="text-center mono text-[11px] max-[480px]:text-[10px] tracking-[.18em] uppercase text-muted mb-6 max-[600px]:mb-5">
-              Worked with founders &amp; teams across
-            </div>
+          {/* City marquee - integrated, quieter */}
+          <div className="mt-24 max-[600px]:mt-16">
             <div
-              className="flex gap-[60px] max-[600px]:gap-10 whitespace-nowrap overflow-hidden"
+              className="flex whitespace-nowrap overflow-hidden"
               style={{
-                maskImage:
-                  "linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%)",
-                WebkitMaskImage:
-                  "linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%)",
+                maskImage: "linear-gradient(90deg, transparent 0%, #000 15%, #000 85%, transparent 100%)",
+                WebkitMaskImage: "linear-gradient(90deg, transparent 0%, #000 15%, #000 85%, transparent 100%)",
               }}
             >
-              <div className="flex gap-[60px] max-[600px]:gap-8 max-[480px]:gap-6 flex-none animate-scroll">
+              <div className="flex gap-12 max-[600px]:gap-8 flex-none animate-scroll">
                 {[
-                  "Dubai",
-                  "Abu Dhabi",
-                  "Doha",
-                  "Sydney",
-                  "Toronto",
-                  "Kochi",
-                  "Bangalore",
-                  "Sharjah",
-                  "London",
-                  "Dubai",
-                  "Abu Dhabi",
-                  "Doha",
-                  "Sydney",
-                  "Toronto",
-                  "Kochi",
-                  "Bangalore",
-                  "Sharjah",
-                  "London",
+                  "Dubai", "Sydney", "Toronto", "Kochi", "Bangalore", "London", "Doha", "Abu Dhabi",
+                  "Dubai", "Sydney", "Toronto", "Kochi", "Bangalore", "London", "Doha", "Abu Dhabi",
                 ].map((city, i) => (
                   <span
                     key={i}
-                    className="serif italic text-[30px] max-[600px]:text-[24px] max-[480px]:text-[20px] text-ink-2 opacity-70 after:content-['·'] after:ml-[60px] max-[600px]:after:ml-8 max-[480px]:after:ml-6 after:text-accent after:not-italic"
+                    className="text-[15px] max-[600px]:text-[13px] text-muted/60 tracking-wide uppercase"
                   >
                     {city}
                   </span>
@@ -286,317 +172,216 @@ export default function HomePage() {
       {/* Services Section */}
       <section
         id="services"
-        className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] bg-bg-2 border-t border-b border-white/[.06]"
+        className="relative py-section bg-bg-2"
       >
-        {/* Background gradient */}
+        {/* Subtle gradient */}
         <div
-          className="absolute inset-0 z-0 pointer-events-none"
+          className="absolute inset-0 pointer-events-none"
           style={{
-            background:
-              "radial-gradient(40% 50% at 10% 20%, rgba(111,168,255,.10), transparent 60%), radial-gradient(40% 60% at 90% 80%, rgba(244,197,140,.07), transparent 60%)",
+            background: "radial-gradient(ellipse 60% 40% at 50% 0%, rgba(111,168,255,0.04), transparent 50%)"
           }}
         />
 
-        <div className="container relative z-[1]">
+        <div className="container relative">
           {/* Section header */}
-          <div className="flex gap-12 max-[900px]:gap-6 items-end justify-between mb-12 max-[900px]:mb-8 max-[900px]:flex-col max-[900px]:items-start" data-animate>
-            <div className="max-w-[64ch]">
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-                &nbsp;&nbsp;What I do
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 balance">
-                Twelve ways I can <em className="italic text-ink-2">help your website</em> earn
-                its keep.
-              </h2>
-            </div>
-            <div className="text-sm max-[600px]:text-[13px] text-ink-2 max-w-[38ch] max-[900px]:max-w-none">
-              From custom builds to a one-evening fix, every project is handled personally — no
-              agency layers, no template farms. Pick what fits, or describe your problem and I'll
-              tell you which one you actually need.
-            </div>
+          <div className="max-w-2xl mb-16 max-[600px]:mb-10">
+            <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Services</p>
+            <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
+              What I can help you build
+            </h2>
+            <p className="text-ink-2 text-[17px] leading-relaxed">
+              From custom builds to quick fixes, every project is handled personally — no agency layers.
+            </p>
           </div>
 
           {/* Services grid */}
-          <div className="grid grid-cols-4 gap-[14px] max-[1100px]:grid-cols-3 max-[780px]:grid-cols-2 max-[480px]:grid-cols-1 stagger-children">
+          <div className="grid grid-cols-4 gap-4 max-[1100px]:grid-cols-3 max-[780px]:grid-cols-2 max-[480px]:grid-cols-1">
             {services.map((service) => (
               <ServiceCard key={service.id} {...service} />
             ))}
           </div>
 
           {/* CTA */}
-          <div className="flex justify-center mt-9">
-            <Button variant="ghost" href="/services" showChevron>
-              Explore all 36 services
-            </Button>
+          <div className="flex justify-center mt-12">
+            <a
+              href="/services"
+              className="inline-flex items-center gap-2 text-[15px] text-ink-2 hover:text-ink transition-colors"
+            >
+              View all services
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M6 12l4-4-4-4" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
 
       {/* Why Me Section */}
-      <section id="about" className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] overflow-hidden">
-        {/* Background photo */}
-        <div
-          className="absolute inset-0 z-0 bg-cover bg-center opacity-100"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(6,7,10,.85) 0%, rgba(6,7,10,.7) 50%, rgba(6,7,10,.92) 100%), url('https://images.unsplash.com/photo-1546484959-f9a381d1330d?auto=format&fit=crop&w=2400&q=80')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        />
-
-        <div className="container relative z-[1]">
-          {/* Section header */}
-          <div className="flex gap-12 max-[900px]:gap-6 items-end justify-between mb-12 max-[900px]:mb-8 max-[900px]:flex-col max-[900px]:items-start" data-animate>
-            <div className="max-w-[64ch]">
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-warm shadow-[0_0_12px_#F4C58C]" />
-                &nbsp;&nbsp;Why me
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 balance">
-                Why clients choose me <em className="italic text-ink-2">over an agency.</em>
+      <section id="about" className="relative py-section">
+        <div className="container">
+          {/* Section header with photo */}
+          <div className="grid grid-cols-[1fr_auto] gap-16 max-[900px]:grid-cols-1 max-[900px]:gap-10 mb-16 max-[600px]:mb-10">
+            <div className="max-w-xl">
+              <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">About</p>
+              <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-6">
+                Why clients choose me over an agency
               </h2>
+              <p className="text-ink-2 text-[17px] leading-relaxed">
+                I am the developer, the project manager, and the person who answers your WhatsApp on Sunday evening. Less overhead, more accountability.
+              </p>
             </div>
-            <div className="text-sm max-[600px]:text-[13px] text-ink-2 max-w-[38ch] max-[900px]:max-w-none">
-              Agencies charge for layers of management. I am the developer, the project manager,
-              and the person who answers your WhatsApp on Sunday evening. Less overhead, more
-              accountability.
+            <div className="max-[900px]:order-first max-[900px]:justify-self-center">
+              <img
+                src="/AKSHAY-VT.webp"
+                alt="Akshay V T"
+                className="w-48 h-48 max-[600px]:w-36 max-[600px]:h-36 rounded-2xl object-cover border border-white/10"
+              />
             </div>
           </div>
 
-          {/* Why cards grid */}
-          <div className="grid grid-cols-3 gap-[14px] max-[960px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-3 stagger-children">
+          {/* Why cards grid - simpler */}
+          <div className="grid grid-cols-3 gap-6 max-[960px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-4">
             {[
               {
-                num: "i.",
-                title: "You talk to me directly",
-                description:
-                  "No middlemen, no PMs reading back what they don't understand. I handle your project personally — start to finish.",
+                title: "Direct communication",
+                description: "No middlemen. I handle your project personally — start to finish.",
               },
               {
-                num: "ii.",
                 title: "Senior-level quality",
-                description:
-                  "Six years of shipping production sites for businesses that depend on them. Every deliverable is production-grade — not \"good enough\".",
+                description: "Six years shipping production sites for businesses that depend on them.",
               },
               {
-                num: "iii.",
                 title: "Fast turnaround",
-                description:
-                  "Simple sites in 3–7 days. Larger builds on a clear schedule. I respect deadlines because your launch matters.",
+                description: "Simple sites in 3–7 days. Larger builds on a clear schedule.",
               },
               {
-                num: "iv.",
-                title: "Global client experience",
-                description:
-                  "Built sites for clients in Qatar, Australia, UAE, India and beyond. I understand what works for Gulf NRIs, Kerala SMBs and global startups.",
+                title: "Global experience",
+                description: "Built sites for clients in UAE, Australia, Canada, India and beyond.",
               },
               {
-                num: "v.",
                 title: "Ongoing support",
-                description:
-                  "I don't vanish after launch. Need a copy change, plugin update, urgent fix? I'm here — and I respond within hours, not weeks.",
+                description: "I don't vanish after launch. I respond within hours, not weeks.",
               },
               {
-                num: "vi.",
-                title: "SEO baked in",
-                description:
-                  "Every site I build is optimised for Google from day one — semantic markup, Core Web Vitals, schema, the lot. Not bolted on later.",
+                title: "SEO included",
+                description: "Every site is optimised for Google from day one — not bolted on later.",
               },
             ].map((card, i) => (
-              <Glass key={i} variant="warm" className="p-7 max-[600px]:p-5 px-[26px] max-[600px]:px-5 min-h-[240px] max-[600px]:min-h-0">
-                <span className="serif italic text-[34px] max-[600px]:text-[28px] text-warm block mb-[18px] max-[600px]:mb-3 leading-none">
-                  {card.num}
-                </span>
-                <h3 className="text-xl max-[600px]:text-lg font-medium tracking-tight m-0 mb-[10px] max-[600px]:mb-2">{card.title}</h3>
-                <p className="m-0 text-[14.5px] max-[600px]:text-[13px] text-ink-2 leading-[1.55]">{card.description}</p>
-              </Glass>
+              <div
+                key={i}
+                className="p-6 rounded-xl bg-bg-2 border border-white/[0.04]"
+              >
+                <h3 className="text-[17px] font-medium mb-2">{card.title}</h3>
+                <p className="text-[15px] text-ink-2 leading-relaxed">{card.description}</p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Process Section */}
-      <section className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] bg-bg-2 border-t border-white/[.06]">
-        {/* Background gradient */}
-        <div
-          className="absolute inset-0 z-0 pointer-events-none"
-          style={{
-            background:
-              "radial-gradient(60% 60% at 50% 100%, rgba(182,155,255,.10), transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(111,168,255,.06), transparent 70%)",
-          }}
-        />
-
-        <div className="container relative z-[1]">
+      <section className="relative py-section bg-bg-2">
+        <div className="container">
           {/* Section header */}
-          <div className="flex gap-12 max-[900px]:gap-6 items-end justify-between mb-12 max-[900px]:mb-8 max-[900px]:flex-col max-[900px]:items-start" data-animate>
-            <div className="max-w-[64ch]">
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-                &nbsp;&nbsp;How it works
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 balance">
-                From "I need a site" to <em className="italic text-ink-2">"it's live"</em> in three
-                honest steps.
-              </h2>
-            </div>
-            <div className="text-sm max-[600px]:text-[13px] text-ink-2 max-w-[38ch] max-[900px]:max-w-none">
-              No discovery decks. No 30-page proposals. We talk, I scope it, and I build. The whole
-              thing is calibrated for small teams that need to move now.
-            </div>
+          <div className="max-w-2xl mb-16 max-[600px]:mb-10">
+            <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Process</p>
+            <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
+              How it works
+            </h2>
+            <p className="text-ink-2 text-[17px] leading-relaxed">
+              No discovery decks. No 30-page proposals. We talk, I scope it, and I build.
+            </p>
           </div>
 
           {/* Process steps */}
-          <div className="grid grid-cols-3 gap-[14px] max-[600px]:gap-3 relative max-[900px]:grid-cols-1 stagger-children">
+          <div className="grid grid-cols-3 gap-8 max-[900px]:grid-cols-1 max-[900px]:gap-6">
             {[
               {
-                num: "STEP 01",
-                title: (
-                  <>
-                    Tell me about
-                    <br className="max-[600px]:hidden" />
-                    <span className="max-[600px]:hidden"> </span>your project
-                  </>
-                ),
-                description:
-                  "WhatsApp, email, or the form. Free consultation — no commitment, no upsell. Even if it's just \"my site is broken, can you look?\"",
-                time: "~ 15 min call",
+                num: "01",
+                title: "Tell me about your project",
+                description: "WhatsApp, email, or the form. Free consultation — no commitment.",
               },
               {
-                num: "STEP 02",
-                title: (
-                  <>
-                    Get a clear,
-                    <br className="max-[600px]:hidden" />
-                    <span className="max-[600px]:hidden"> </span>honest quote
-                  </>
-                ),
-                description:
-                  "A scoped proposal with a fixed price, a timeline, and exactly what you'll get. No surprise add-ons. No agency fluff.",
-                time: "~ 24–48 hours",
+                num: "02",
+                title: "Get a clear quote",
+                description: "A scoped proposal with a fixed price and timeline. No surprises.",
               },
               {
-                num: "STEP 03",
-                title: (
-                  <>
-                    I build it.
-                    <br className="max-[600px]:hidden" />
-                    <span className="max-[600px]:hidden"> </span>You launch.
-                  </>
-                ),
-                description:
-                  "Fast, SEO-optimised, and yours to keep. I stay available after delivery for fixes, tweaks, and the inevitable \"can we add one more thing?\"",
-                time: "5 days – 4 weeks",
+                num: "03",
+                title: "I build. You launch.",
+                description: "Fast, SEO-optimised, and yours to keep. Support included.",
               },
             ].map((step, i) => (
-              <Glass key={i} className="p-7 max-[600px]:p-5 min-h-[280px] max-[600px]:min-h-0 flex flex-col">
-                <div className="mono text-[11px] max-[600px]:text-[10px] text-accent tracking-wide mb-5 max-[600px]:mb-3">{step.num}</div>
-                <h3 className="serif text-[28px] max-[600px]:text-[22px] leading-[1.1] tracking-tight m-0 mb-4 max-[600px]:mb-3">
-                  {step.title}
-                </h3>
-                <p className="m-0 mb-auto text-[14.5px] max-[600px]:text-[13px] text-ink-2 leading-[1.55]">
-                  {step.description}
-                </p>
-                <div className="mt-5 max-[600px]:mt-4 pt-5 max-[600px]:pt-4 border-t border-dashed border-white/10 flex items-center justify-between gap-3">
-                  <span className="text-xs max-[600px]:text-[11px] text-muted">Time</span>
-                  <strong className="text-[13px] max-[600px]:text-[12px] text-ink">{step.time}</strong>
+              <div key={i} className="flex gap-5">
+                <div className="text-[40px] max-[600px]:text-[32px] font-light text-white/10 leading-none">
+                  {step.num}
                 </div>
-              </Glass>
+                <div>
+                  <h3 className="text-[18px] font-medium mb-2">{step.title}</h3>
+                  <p className="text-[15px] text-ink-2 leading-relaxed">{step.description}</p>
+                </div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] bg-bg">
+      <section id="projects" className="relative py-section">
         <div className="container relative z-[1]">
           {/* Section header */}
-          <div className="flex gap-12 max-[900px]:gap-6 items-end justify-between mb-12 max-[900px]:mb-8 max-[900px]:flex-col max-[900px]:items-start" data-animate>
-            <div className="max-w-[64ch]">
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-                &nbsp;&nbsp;Selected work
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 balance">
-                A few recent builds <em className="italic text-ink-2">worth showing.</em>
-              </h2>
-            </div>
-            <div className="text-sm max-[600px]:text-[13px] text-ink-2 max-w-[38ch] max-[900px]:max-w-none">
+          <div className="max-w-2xl mb-16 max-[600px]:mb-10">
+            <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Selected Work</p>
+            <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
+              A few recent builds <em className="italic text-ink-2">worth showing.</em>
+            </h2>
+            <p className="text-ink-2 text-[17px] leading-relaxed">
               Each project below shipped on schedule, passed Core Web Vitals, and continues to
               rank. Live URLs, full case studies and tech stacks on request.
-            </div>
+            </p>
           </div>
 
-          {/* Projects grid */}
-          <div className="grid grid-cols-12 max-[900px]:flex max-[900px]:flex-col gap-[14px] max-[600px]:gap-3">
-            {projects.map((project) => (
+          {/* Projects grid - cleaner design */}
+          <div className="grid grid-cols-2 max-[900px]:grid-cols-1 gap-6 max-[600px]:gap-4">
+            {projects.slice(0, 4).map((project) => (
               <article
                 key={project.id}
-                className="relative rounded-2xl max-[600px]:rounded-xl overflow-hidden isolate min-h-[460px] max-[900px]:min-h-[380px] max-[600px]:min-h-[320px] flex flex-col justify-end p-7 max-[600px]:p-5 border border-white/[.08] group cursor-pointer transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_25px_50px_-12px_rgba(0,0,0,0.5),0_0_0_1px_rgba(255,255,255,0.1)]"
-                style={{
-                  gridColumn: `span ${project.span}`,
-                }}
+                className="group relative rounded-2xl overflow-hidden bg-bg-2 border border-white/[0.06] transition-all duration-500 hover:border-white/15 hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.5)]"
               >
-                {/* Photo background */}
-                <div
-                  className="absolute inset-0 z-[-2] bg-cover bg-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
-                  style={{ backgroundImage: `url(${project.image})` }}
-                />
-                {/* Dark overlay */}
-                <div
-                  className="absolute inset-0 z-[-1] transition-opacity duration-500 group-hover:opacity-90"
-                  style={{
-                    background:
-                      "linear-gradient(180deg, rgba(6,7,10,.45) 0%, rgba(6,7,10,.65) 40%, rgba(6,7,10,.92) 100%)",
-                  }}
-                />
+                {/* Image */}
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    style={{ backgroundImage: `url(${project.image})` }}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-bg-2 via-transparent to-transparent" />
 
-                {/* Top tags */}
-                <div className="absolute top-6 max-[600px]:top-4 left-6 max-[600px]:left-4 right-6 max-[600px]:right-4 flex items-center justify-between gap-3 max-[480px]:gap-2">
-                  <span className="inline-flex items-center gap-2 max-[480px]:gap-1.5 px-3 max-[480px]:px-2 py-[7px] max-[480px]:py-1.5 rounded-pill bg-gradient-to-b from-white/18 to-white/6 backdrop-blur-[12px] backdrop-saturate-[160%] border border-white/18 mono text-[11px] max-[480px]:text-[10px] tracking-wider text-ink">
-                    <span
-                      className={`inline-block w-1.5 h-1.5 rounded-full flex-shrink-0 ${
-                        project.tagColor === "accent"
-                          ? "bg-accent shadow-[0_0_8px_#6FA8FF]"
-                          : project.tagColor === "accent-2"
-                          ? "bg-accent-2 shadow-[0_0_8px_#B69BFF]"
-                          : project.tagColor === "warm"
-                          ? "bg-warm shadow-[0_0_8px_#F4C58C]"
-                          : "bg-green shadow-[0_0_8px_#42E47A]"
-                      }`}
-                    />
-                    {project.tags}
-                  </span>
-                  <span className="mono text-[11px] max-[480px]:text-[10px] text-white/70 tracking-wider max-[380px]:hidden">
-                    {project.location}
-                  </span>
+                  {/* Category tag */}
+                  <div className="absolute top-4 left-4">
+                    <span className="px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md text-[11px] text-white/90 font-medium">
+                      {project.tags}
+                    </span>
+                  </div>
                 </div>
 
                 {/* Content */}
-                <h3 className="serif font-normal text-[clamp(22px,3.2vw,42px)] leading-[1.06] tracking-tight m-0 mb-3 max-[600px]:mb-2 balance transition-transform duration-500 ease-out group-hover:-translate-y-1">
-                  {project.title} — <em className="italic opacity-78">{project.subtitle}</em>
-                </h3>
-                <p className="m-0 mb-[22px] max-[600px]:mb-4 text-[14.5px] max-[600px]:text-[13px] text-ink-2 max-w-[50ch] transition-all duration-500 ease-out group-hover:-translate-y-0.5 group-hover:text-ink/90">
-                  {project.description}
-                </p>
+                <div className="p-6 max-[600px]:p-5">
+                  <h3 className="serif text-[22px] max-[600px]:text-[20px] font-medium mb-2 group-hover:text-accent transition-colors">
+                    {project.title}
+                  </h3>
+                  <p className="text-[14px] text-ink-2 leading-relaxed mb-4 line-clamp-2">
+                    {project.description}
+                  </p>
 
-                {/* Outcomes */}
-                <div className="flex gap-[18px] max-[600px]:gap-3 flex-wrap px-[18px] max-[600px]:px-3 py-[14px] max-[600px]:py-3 rounded-2xl max-[600px]:rounded-xl bg-gradient-to-b from-black/32 to-black/12 backdrop-blur-[10px] backdrop-saturate-[160%] border border-white/10 transition-all duration-500 ease-out group-hover:border-white/20 group-hover:bg-gradient-to-b group-hover:from-black/40 group-hover:to-black/20">
-                  {project.outcomes.map((outcome, i) => (
-                    <div key={i} className="flex flex-col gap-[2px]">
-                      <span className="mono text-[10px] max-[480px]:text-[9px] text-muted uppercase tracking-[.12em]">
-                        {outcome.label}
-                      </span>
-                      <span
-                        className={`serif text-2xl max-[600px]:text-xl tracking-tight ${
-                          outcome.mono ? "mono text-sm max-[600px]:text-xs" : ""
-                        }`}
-                      >
-                        {outcome.value}
-                      </span>
-                    </div>
-                  ))}
+                  {/* Simple stats row */}
+                  <div className="flex items-center gap-6 pt-4 border-t border-white/[0.06]">
+                    {project.outcomes.slice(0, 2).map((outcome, i) => (
+                      <div key={i} className="flex items-baseline gap-2">
+                        <span className="text-[18px] font-medium text-ink">{outcome.value}</span>
+                        <span className="text-[11px] text-muted uppercase tracking-wide">{outcome.label}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </article>
             ))}
@@ -612,34 +397,18 @@ export default function HomePage() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] overflow-hidden">
-        {/* Background photo */}
-        <div
-          className="absolute inset-0 z-0 bg-cover bg-center"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(6,7,10,.78), rgba(6,7,10,.78)), url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2400&q=80')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        />
-
+      <section className="relative py-section bg-bg-2 overflow-hidden">
         <div className="container relative z-[1]">
           {/* Section header */}
-          <div className="flex gap-12 max-[900px]:gap-6 items-end justify-between mb-12 max-[900px]:mb-8 max-[900px]:flex-col max-[900px]:items-start" data-animate>
-            <div className="max-w-[64ch]">
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-warm shadow-[0_0_12px_#F4C58C]" />
-                &nbsp;&nbsp;What clients say
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 balance">
-                Trusted by founders <em className="italic text-ink-2">on three continents.</em>
-              </h2>
-            </div>
-            <div className="text-sm max-[600px]:text-[13px] text-ink-2 max-w-[38ch] max-[900px]:max-w-none">
+          <div className="max-w-2xl mb-16 max-[600px]:mb-10">
+            <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Testimonials</p>
+            <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
+              Trusted by founders <em className="italic text-ink-2">on three continents.</em>
+            </h2>
+            <p className="text-ink-2 text-[17px] leading-relaxed">
               Most of my work comes through referrals from clients I've shipped for over the last
               few years. Here are a few of them — names and businesses real on request.
-            </div>
+            </p>
           </div>
 
           <TestimonialsCarousel />
@@ -647,22 +416,19 @@ export default function HomePage() {
       </section>
 
       {/* Technology Logo Carousel */}
-      <section className="py-24 max-[600px]:py-14 overflow-hidden bg-bg-2">
-        <div className="container mb-10 max-[600px]:mb-6">
-          <div className="text-center">
-            <div className="eyebrow mb-[18px] max-[600px]:mb-3 justify-center">
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-              &nbsp;&nbsp;Trusted Technologies
-            </div>
-            <h2 className="serif font-normal text-[clamp(24px,4vw,48px)] leading-[1.1] tracking-[-.02em] m-0">
+      <section className="py-section overflow-hidden">
+        <div className="container mb-12 max-[600px]:mb-8">
+          <div className="text-center max-w-xl mx-auto">
+            <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Technologies</p>
+            <h2 className="serif text-[clamp(28px,4vw,48px)] leading-[1.1] tracking-[-0.02em]">
               Built with <em className="italic text-ink-2">industry-standard tools</em>
             </h2>
           </div>
         </div>
         <div className="relative">
           {/* Gradient masks */}
-          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-bg-2 to-transparent z-10 pointer-events-none" />
-          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-bg-2 to-transparent z-10 pointer-events-none" />
+          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-bg to-transparent z-10 pointer-events-none" />
+          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-bg to-transparent z-10 pointer-events-none" />
 
           {/* Scrolling track */}
           <div className="flex animate-scroll">
@@ -701,13 +467,12 @@ export default function HomePage() {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)] bg-bg-2">
-        {/* Background gradient */}
+      <section id="faq" className="relative py-section bg-bg-2">
+        {/* Subtle gradient */}
         <div
           className="absolute inset-0 z-0 pointer-events-none"
           style={{
-            background:
-              "radial-gradient(50% 60% at 80% 30%, rgba(111,168,255,.08), transparent 70%), radial-gradient(40% 50% at 20% 80%, rgba(182,155,255,.06), transparent 70%)",
+            background: "radial-gradient(ellipse 60% 40% at 50% 0%, rgba(111,168,255,0.04), transparent 50%)"
           }}
         />
 
@@ -715,20 +480,23 @@ export default function HomePage() {
           <div className="grid grid-cols-[.9fr_1.1fr] gap-16 max-[900px]:gap-10 max-[900px]:grid-cols-1">
             {/* Left side */}
             <div>
-              <div className="eyebrow mb-[18px] max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-                &nbsp;&nbsp;Common questions
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,70px)] leading-[1.0] tracking-[-.02em] m-0 mb-5 max-[600px]:mb-4 balance">
+              <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">FAQ</p>
+              <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
                 Questions you're probably <em className="italic text-ink-2">about to ask.</em>
               </h2>
-              <p className="text-[14.5px] max-[600px]:text-[13px] text-ink-2 leading-[1.55] mb-[18px] max-[600px]:mb-4">
+              <p className="text-ink-2 text-[17px] leading-relaxed mb-6">
                 If yours isn't here, send it on WhatsApp. I read every message myself — not a
                 chatbot, not a VA.
               </p>
-              <Button variant="ghost" href="#contact">
-                Ask a question →
-              </Button>
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2 text-[15px] text-ink-2 hover:text-ink transition-colors"
+              >
+                Ask a question
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <path d="M6 12l4-4-4-4" />
+                </svg>
+              </a>
             </div>
 
             {/* FAQ list */}
@@ -738,30 +506,24 @@ export default function HomePage() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="relative pt-[clamp(96px,10vw,160px)] pb-[clamp(96px,10vw,160px)]">
-        {/* Background gradient */}
+      <section id="contact" className="relative py-section">
+        {/* Subtle gradient */}
         <div
           className="absolute inset-0 z-0 pointer-events-none"
           style={{
-            background:
-              "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(111,168,255,.12), transparent 60%)",
+            background: "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(111,168,255,0.08), transparent 60%)"
           }}
         />
 
         <div className="container relative z-[1]">
-          <Glass className="grid grid-cols-[1fr_1.1fr] gap-12 max-[900px]:gap-8 p-12 max-[900px]:p-8 max-[600px]:p-5 max-[900px]:grid-cols-1">
+          <div className="grid grid-cols-[1fr_1.1fr] gap-16 max-[900px]:gap-10 p-12 max-[900px]:p-8 max-[600px]:p-0 max-[900px]:grid-cols-1 bg-bg-2 max-[600px]:bg-transparent rounded-2xl border border-white/[0.04] max-[600px]:border-0">
             {/* Left: Contact info */}
             <div>
-              <div className="eyebrow mb-5 max-[600px]:mb-3">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
-                &nbsp;&nbsp;Let's talk
-              </div>
-              <h2 className="serif font-normal text-[clamp(28px,5.2vw,56px)] leading-[1.06] tracking-[-.02em] m-0 mb-4 max-[600px]:mb-3">
-                Let's build something
-                <br className="max-[480px]:hidden" />
-                <span className="max-[480px]:hidden"> </span><em className="italic text-ink-2">great together.</em>
+              <p className="text-[13px] text-accent font-medium tracking-wide uppercase mb-4">Contact</p>
+              <h2 className="serif text-[clamp(32px,5vw,56px)] leading-[1.1] tracking-[-0.02em] mb-5">
+                Let's build something <em className="italic text-ink-2">great together.</em>
               </h2>
-              <p className="text-[clamp(15px,1.6vw,21px)] leading-[1.5] text-ink-2 mb-8 max-[600px]:mb-5">
+              <p className="text-ink-2 text-[17px] leading-relaxed mb-8 max-[600px]:mb-6">
                 Free consultation. No commitment. I reply within 24 hours — usually a lot faster.
               </p>
 
@@ -816,79 +578,8 @@ export default function HomePage() {
             </div>
 
             {/* Right: Contact form */}
-            <form className="flex flex-col gap-5 max-[600px]:gap-4">
-              <div className="grid grid-cols-2 gap-4 max-[600px]:gap-3 max-[600px]:grid-cols-1">
-                <div className="flex flex-col gap-2">
-                  <label className="mono text-[11px] max-[480px]:text-[10px] uppercase tracking-[.14em] text-muted">
-                    Your name
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="Ayesha Rahman"
-                    required
-                    className="px-4 max-[480px]:px-3 py-3 max-[480px]:py-2.5 rounded-sm bg-white/[.04] border border-white/10 text-ink text-[15px] max-[480px]:text-[14px] placeholder:text-muted-2 focus:border-accent focus:outline-none transition-colors"
-                  />
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label className="mono text-[11px] max-[480px]:text-[10px] uppercase tracking-[.14em] text-muted">
-                    Email
-                  </label>
-                  <input
-                    type="email"
-                    placeholder="ayesha@company.ae"
-                    required
-                    className="px-4 max-[480px]:px-3 py-3 max-[480px]:py-2.5 rounded-sm bg-white/[.04] border border-white/10 text-ink text-[15px] max-[480px]:text-[14px] placeholder:text-muted-2 focus:border-accent focus:outline-none transition-colors"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-4 max-[600px]:gap-3 max-[600px]:grid-cols-1">
-                <div className="flex flex-col gap-2">
-                  <label className="mono text-[11px] max-[480px]:text-[10px] uppercase tracking-[.14em] text-muted">
-                    Phone (optional)
-                  </label>
-                  <input
-                    type="tel"
-                    placeholder="+971 50 000 0000"
-                    className="px-4 max-[480px]:px-3 py-3 max-[480px]:py-2.5 rounded-sm bg-white/[.04] border border-white/10 text-ink text-[15px] max-[480px]:text-[14px] placeholder:text-muted-2 focus:border-accent focus:outline-none transition-colors"
-                  />
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label className="mono text-[11px] max-[480px]:text-[10px] uppercase tracking-[.14em] text-muted">
-                    What you need
-                  </label>
-                  <select className="px-4 max-[480px]:px-3 py-3 max-[480px]:py-2.5 rounded-sm bg-white/[.04] border border-white/10 text-ink text-[15px] max-[480px]:text-[14px] focus:border-accent focus:outline-none transition-colors appearance-none cursor-pointer">
-                    <option>New website build</option>
-                    <option>Fix an existing site</option>
-                    <option>Maintenance retainer</option>
-                    <option>SEO &amp; performance</option>
-                    <option>AI integration</option>
-                    <option>Not sure yet — let's chat</option>
-                  </select>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label className="mono text-[11px] max-[480px]:text-[10px] uppercase tracking-[.14em] text-muted">
-                  Tell me about your project
-                </label>
-                <textarea
-                  rows={4}
-                  placeholder="A few sentences about your business, the site, and what you're hoping to achieve."
-                  className="px-4 max-[480px]:px-3 py-3 max-[480px]:py-2.5 rounded-sm bg-white/[.04] border border-white/10 text-ink text-[15px] max-[480px]:text-[14px] placeholder:text-muted-2 focus:border-accent focus:outline-none transition-colors resize-none"
-                />
-              </div>
-
-              <div className="flex items-center gap-3 pt-2 max-[480px]:flex-col max-[480px]:items-stretch">
-                <Button variant="primary" type="submit" showChevron>
-                  Send Message
-                </Button>
-                <span className="text-xs max-[480px]:text-[11px] text-muted max-[480px]:text-center">
-                  Usually reply within <b className="text-ink">4 hours</b>
-                </span>
-              </div>
-            </form>
-          </Glass>
+            <ContactForm />
+          </div>
         </div>
       </section>
 
