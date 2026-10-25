@@ -33,7 +33,7 @@ export default function ThankYouPage() {
               </svg>
             </div>
 
-            <h1 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h1 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Message <em className="italic text-green">received.</em>
             </h1>
 

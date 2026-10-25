@@ -24,7 +24,7 @@ export default function NotFound() {
               404
             </div>
 
-            <h1 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h1 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Page <em className="italic text-warm">not found.</em>
             </h1>
 

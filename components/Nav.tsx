@@ -102,9 +102,11 @@ export function Nav() {
               {/* Logo */}
               <a href="/" className="flex items-center px-2">
                 <img
-                  src="/logo.png"
+                  src="/logo-white.png"
                   alt="Akshay V T"
-                  className="h-8 max-[480px]:h-7 w-auto object-contain flex-none brightness-0 invert"
+                  className="h-8 max-[480px]:h-7 w-auto object-contain flex-none"
+                  width={72}
+                  height={32}
                 />
               </a>
 

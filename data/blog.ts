@@ -23,7 +23,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Development",
     featured: true,
     image:
-      "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1124,
   },
   {
@@ -36,7 +36,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min",
     category: "SEO",
     image:
-      "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1287,
   },
   {
@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "10 min",
     category: "Freelancing",
     image:
-      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1356,
   },
   {
@@ -62,7 +62,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min",
     category: "Performance",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1198,
   },
   {
@@ -75,7 +75,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min",
     category: "Web Development",
     image:
-      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1183,
   },
   {
@@ -88,7 +88,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min",
     category: "Freelancing",
     image:
-      "https://images.unsplash.com/photo-1554224311-beee260c201f?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1554224311-beee260c201f?auto=format&fit=crop&w=1600&q=80",
     wordCount: 1342,
   },
 ];

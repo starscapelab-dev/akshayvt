@@ -62,7 +62,7 @@ export default function CanadaPage() {
           </>
         }
         lede="From Toronto's business hub to Vancouver's tech scene — professional web development for Canadian businesses at competitive rates."
-        backgroundImage="https://images.unsplash.com/photo-1517090504586-fde19ea6066f?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1517090504586-fde19ea6066f?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Intro Section */}
@@ -218,7 +218,7 @@ export default function CanadaPage() {
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
                 &nbsp;&nbsp;Across Canada
               </div>
-              <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+              <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
                 Cities I <em className="italic text-ink-2">serve.</em>
               </h2>
               <p className="text-[clamp(17px,1.6vw,21px)] leading-[1.5] text-ink-2 mt-4">
@@ -273,7 +273,7 @@ export default function CanadaPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;What I offer
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
               Services for <em className="italic text-ink-2">Canadian businesses.</em>
             </h2>
           </div>
@@ -333,7 +333,7 @@ export default function CanadaPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;Ready to start?
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Let's build your{" "}
               <em className="italic text-ink-2">Canadian presence.</em>
             </h2>

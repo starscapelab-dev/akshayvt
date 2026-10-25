@@ -87,7 +87,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
           {/* Title */}
           <h1
-            className="serif text-[clamp(38px,5.4vw,72px)] leading-[1.02] tracking-[-.022em] m-0 mb-7 balance max-w-[22ch]"
+            className="serif text-[clamp(30px,5.4vw,72px)] leading-[1.02] tracking-[-.022em] m-0 mb-7 balance max-w-[22ch]"
             style={{
               textWrap: "balance",
             }}
@@ -518,7 +518,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
                   &nbsp;&nbsp;Keep reading
                 </div>
-                <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+                <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
                   Related <em className="italic text-ink-2">articles.</em>
                 </h2>
               </div>
@@ -567,7 +567,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           className="absolute inset-0 z-0"
           style={{
             background:
-              "linear-gradient(180deg, var(--bg) 0%, rgba(6,7,10,.55) 25%, rgba(6,7,10,.6) 75%, var(--bg) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=80')",
+              "linear-gradient(180deg, var(--bg) 0%, rgba(6,7,10,.55) 25%, rgba(6,7,10,.6) 75%, var(--bg) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80')",
             backgroundSize: "cover",
             backgroundPosition: "center",
             borderRadius: "32px",
@@ -580,7 +580,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;Apply the framework
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Try the WhatsApp test <em className="italic text-ink-2">on me.</em>
             </h2>
             <p className="text-[clamp(17px,1.6vw,21px)] leading-[1.5] text-ink-2 mb-8">

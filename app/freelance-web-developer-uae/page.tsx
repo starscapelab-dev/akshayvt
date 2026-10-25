@@ -51,7 +51,7 @@ export default function UAEPage() {
           </>
         }
         lede="I serve businesses across Dubai, Abu Dhabi, Sharjah, Ajman, and the wider UAE. Fast, SEO-optimized websites for local businesses, consultancies, e-commerce stores, and SaaS companies."
-        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=80"
       />
 
       <section className="py-20">

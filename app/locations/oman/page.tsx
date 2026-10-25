@@ -62,7 +62,7 @@ export default function OmanPage() {
           </>
         }
         lede="From Muscat's corporate sector to Sohar's industrial zone and Salalah's tourism industry — professional web development for businesses across Oman."
-        backgroundImage="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Intro Section */}
@@ -218,7 +218,7 @@ export default function OmanPage() {
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
                 &nbsp;&nbsp;Across Oman
               </div>
-              <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+              <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
                 Cities I <em className="italic text-ink-2">serve.</em>
               </h2>
               <p className="text-[clamp(17px,1.6vw,21px)] leading-[1.5] text-ink-2 mt-4">
@@ -273,7 +273,7 @@ export default function OmanPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;What I offer
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
               Services for <em className="italic text-ink-2">Omani businesses.</em>
             </h2>
           </div>
@@ -333,7 +333,7 @@ export default function OmanPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;Ready to start?
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Let's build your{" "}
               <em className="italic text-ink-2">Omani presence.</em>
             </h2>

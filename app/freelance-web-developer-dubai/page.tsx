@@ -54,7 +54,7 @@ export default function DubaiPage() {
           </>
         }
         lede="Dubai businesses move fast — and your website needs to keep up. I'm a freelance web developer with 6+ years of experience working with clients across Dubai, Abu Dhabi, and the wider UAE. I build modern, SEO-optimized websites that help UAE businesses attract customers and grow online."
-        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Main Content */}

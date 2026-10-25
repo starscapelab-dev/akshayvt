@@ -33,7 +33,7 @@ export default function BlogPage() {
           </>
         }
         lede="No fluff, no filler. Just honest articles about web development, SEO, performance, and what I've learned building sites for clients across UAE, India and Australia."
-        backgroundImage="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Topics Filter */}

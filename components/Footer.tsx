@@ -10,9 +10,12 @@ export function Footer() {
           <div className="max-[900px]:col-span-2 max-[560px]:col-span-1">
             <a href="/" className="inline-block mb-4">
               <img
-                src="/logo.png"
+                src="/logo-white.png"
                 alt="Akshay V T"
-                className="h-10 max-[600px]:h-9 w-auto object-contain brightness-0 invert"
+                className="h-10 max-[600px]:h-9 w-auto object-contain"
+                width={90}
+                height={40}
+                loading="lazy"
               />
             </a>
             <p className="text-ink-2 text-[14.5px] max-[600px]:text-[13px] leading-[1.6] max-w-[36ch]">

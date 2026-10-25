@@ -122,7 +122,7 @@ export default function ContactPage() {
           </>
         }
         lede="Free consultation. No commitment. WhatsApp, email, or the form — your pick. I reply within 24 hours, usually within 3."
-        backgroundImage="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Contact Grid */}
@@ -488,7 +488,7 @@ export default function ContactPage() {
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
                 &nbsp;&nbsp;Before you ask
               </div>
-              <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0">
+              <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0">
                 Things people <em className="italic text-ink-2">usually want to know.</em>
               </h2>
             </div>

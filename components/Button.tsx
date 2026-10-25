@@ -31,14 +31,8 @@ export function Button({
 
   const variantStyles = {
     primary: cn(
-      "bg-gradient-to-b from-white to-[#d9e2f5] text-bg",
-      "shadow-btn-primary",
-      "hover:shadow-btn-primary-hover hover:-translate-y-[3px] hover:scale-[1.02]",
-      // Shine effect
-      "before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent",
-      "before:translate-x-[-200%] before:skew-x-[-20deg]",
-      "before:transition-transform before:duration-700 before:ease-[cubic-bezier(0.16,1,0.3,1)]",
-      "hover:before:translate-x-[200%]"
+      "bg-white text-bg",
+      "hover:bg-[#e8edf7] hover:-translate-y-px"
     ),
     ghost: cn(
       "bg-gradient-to-b from-white/10 to-white/4",

@@ -50,7 +50,7 @@ export default function LocationsPage() {
           </>
         }
         lede="I work with businesses across the UAE, India, Australia, and beyond. Different time zones, same professional service — direct communication with the person building your site."
-        backgroundImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
       />
 
       {/* Saudi Arabia Featured Hub */}
@@ -60,7 +60,7 @@ export default function LocationsPage() {
             <div className="grid grid-cols-[1fr_1.2fr] max-[820px]:grid-cols-1">
               <div
                 className="min-h-[280px] max-[820px]:min-h-[200px] bg-cover bg-center transition-transform duration-[1.2s] group-hover:scale-[1.02]"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?auto=format&fit=crop&w=2400&q=80')" }}
+                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?auto=format&fit=crop&w=1600&q=80')" }}
               />
               <div className="p-8 max-[600px]:p-6 flex flex-col justify-center">
                 <div className="flex items-center gap-2 mb-3">
@@ -180,7 +180,7 @@ export default function LocationsPage() {
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-warm shadow-[0_0_12px_#F4C58C]" />
                 &nbsp;&nbsp;Not listed?
               </div>
-              <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+              <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
                 I work with clients <em className="italic text-ink-2">anywhere.</em>
               </h2>
               <p className="text-[15.5px] text-ink-2 leading-[1.6] mb-6">
@@ -281,7 +281,7 @@ export default function LocationsPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;Ready to start?
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Let's talk about{" "}
               <em className="italic text-ink-2">your project.</em>
             </h2>

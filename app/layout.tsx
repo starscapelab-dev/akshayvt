@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, DM_Sans, JetBrains_Mono } from "next/font/google";
 import { QuoteProvider } from "@/components/QuoteContext";
-import { ScrollAnimations, AnimatedGradientBackground } from "@/components/ScrollAnimations";
+import { ScrollAnimations, AmbientBackground } from "@/components/ScrollAnimations";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -34,14 +34,6 @@ export const metadata: Metadata = {
   },
   description:
     "Freelance web developer specializing in React & Next.js. 6+ years building websites for businesses in Dubai, Kerala & worldwide.",
-  icons: {
-    icon: [
-      { url: "/logo.png", type: "image/png" },
-    ],
-    apple: [
-      { url: "/logo.png", sizes: "180x180", type: "image/png" },
-    ],
-  },
   keywords: [
     "freelance web developer",
     "web developer dubai",
@@ -159,7 +151,7 @@ const jsonLd = {
       "@id": "https://www.akshayvt.com/#service",
       name: "Akshay V T - Web Development Services",
       url: "https://www.akshayvt.com",
-      logo: "https://www.akshayvt.com/logo.png",
+      logo: "https://www.akshayvt.com/icon-512.png",
       image: "https://www.akshayvt.com/og-image.jpg",
       description:
         "Professional web development services including React, Next.js, e-commerce, and SEO optimization for businesses worldwide.",
@@ -244,6 +236,11 @@ const jsonLd = {
   ],
 };
 
+export const viewport: Viewport = {
+  themeColor: "#050506",
+  colorScheme: "dark",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -257,11 +254,11 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans antialiased text-ink bg-bg overflow-x-hidden tracking-tight">
-        <AnimatedGradientBackground />
+      <body className="font-sans antialiased text-ink bg-bg tracking-tight">
+        <AmbientBackground />
         <ScrollAnimations />
         <QuoteProvider>
-          <div className="overflow-x-hidden w-full max-w-[100vw]">
+          <div className="overflow-x-clip w-full">
             {children}
           </div>
         </QuoteProvider>

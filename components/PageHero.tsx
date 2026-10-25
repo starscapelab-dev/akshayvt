@@ -20,7 +20,7 @@ export function PageHero({
   primaryCta,
   secondaryCta,
   stats,
-  backgroundImage = "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2400&q=80",
+  backgroundImage = "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80",
 }: PageHeroProps) {
   return (
     <header className="relative min-h-[720px] pt-[168px] pb-20 overflow-hidden isolate">
@@ -80,7 +80,7 @@ export function PageHero({
         </div>
 
         {/* Title */}
-        <h1 className="serif font-normal text-[clamp(46px,6.8vw,96px)] leading-[.98] tracking-[-.022em] mb-6 max-w-[20ch] balance">
+        <h1 className="serif font-normal text-[clamp(36px,6.8vw,96px)] leading-[.98] tracking-[-.022em] mb-6 max-w-[20ch] balance">
           {title}
         </h1>
 

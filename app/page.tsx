@@ -92,7 +92,7 @@ export default function HomePage() {
         />
 
         <div className="container relative z-10">
-          <div className="max-w-3xl mx-auto text-center">
+          <div className="max-w-3xl mx-auto text-center stagger-children">
             {/* Availability badge - subtle */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.06] mb-8 max-[600px]:mb-6">
               <span className="w-1.5 h-1.5 rounded-full bg-success animate-pulse" />
@@ -441,6 +441,9 @@ export default function HomePage() {
                       src={logo.src}
                       alt={logo.name}
                       className="w-10 h-10 max-[600px]:w-7 max-[600px]:h-7 object-contain opacity-80 hover:opacity-100 transition-opacity"
+                      width={40}
+                      height={40}
+                      loading="lazy"
                     />
                   </div>
                   <span className="mono text-[11px] max-[600px]:text-[9px] text-muted tracking-wide">{logo.name}</span>
@@ -456,6 +459,9 @@ export default function HomePage() {
                       src={logo.src}
                       alt={logo.name}
                       className="w-10 h-10 max-[600px]:w-7 max-[600px]:h-7 object-contain opacity-80 hover:opacity-100 transition-opacity"
+                      width={40}
+                      height={40}
+                      loading="lazy"
                     />
                   </div>
                   <span className="mono text-[11px] max-[600px]:text-[9px] text-muted tracking-wide">{logo.name}</span>

@@ -48,7 +48,7 @@ export default function KeralaPage() {
           </>
         }
         lede="I'm based in Kerala and serve Kerala businesses, NRI entrepreneurs, and clients globally. Whether you're in Kochi, Thiruvananthapuram, Thrissur, or Calicut — I build websites that attract customers and generate business."
-        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=80"
       />
 
       <section className="py-20">

@@ -8,35 +8,12 @@
   }
 
   html {
-    overflow-x: hidden;
-    max-width: 100vw;
     scroll-behavior: smooth;
+    scroll-padding-top: 96px;
   }
 
   body {
-    overflow-x: hidden;
-    max-width: 100vw;
-    position: relative;
-  }
-
-  /* Prevent ALL horizontal overflow globally */
-  *,
-  *::before,
-  *::after {
-    max-width: 100vw;
-  }
-
-  /* Ensure main content wrapper doesn't overflow */
-  #__next,
-  main,
-  article,
-  section,
-  header,
-  footer,
-  nav,
-  aside,
-  div {
-    max-width: 100%;
+    overflow-x: clip;
   }
 
   body {
@@ -120,8 +97,16 @@
   }
 
   .glass-blur {
-    backdrop-filter: saturate(180%) blur(40px);
-    -webkit-backdrop-filter: saturate(180%) blur(40px);
+    backdrop-filter: saturate(160%) blur(16px);
+    -webkit-backdrop-filter: saturate(160%) blur(16px);
+  }
+
+  /* Backdrop blur on every card is the main scroll-jank source on phones; the dark bg reads the same without it */
+  @media (max-width: 768px) {
+    .glass-blur {
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
   }
 
   .line {
@@ -651,67 +636,6 @@
    INTERSECTION OBSERVER BASED ANIMATIONS
    ═══════════════════════════════════════════════════════════ */
 
-/* Global smooth fade-in for auto-animated elements */
-[data-auto-animated] {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.8s var(--ease-out-expo),
-              transform 0.8s var(--ease-out-expo);
-  transition-delay: var(--stagger-delay, 0ms);
-  will-change: opacity, transform;
-}
-
-[data-auto-animated].in-view {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Initial hidden state for scroll animations - SMOOTHER */
-[data-animate] {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 1s var(--ease-out-expo),
-              transform 1s var(--ease-out-expo);
-  will-change: opacity, transform;
-}
-
-[data-animate].in-view {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-[data-animate="fade-left"] {
-  transform: translateX(-50px);
-}
-
-[data-animate="fade-left"].in-view {
-  transform: translateX(0);
-}
-
-[data-animate="fade-right"] {
-  transform: translateX(50px);
-}
-
-[data-animate="fade-right"].in-view {
-  transform: translateX(0);
-}
-
-[data-animate="scale"] {
-  transform: scale(0.9);
-}
-
-[data-animate="scale"].in-view {
-  transform: scale(1);
-}
-
-/* Delay utilities for staggering */
-[data-delay="100"] { transition-delay: 0.1s; }
-[data-delay="200"] { transition-delay: 0.2s; }
-[data-delay="300"] { transition-delay: 0.3s; }
-[data-delay="400"] { transition-delay: 0.4s; }
-[data-delay="500"] { transition-delay: 0.5s; }
-[data-delay="600"] { transition-delay: 0.6s; }
-
 /* ═══════════════════════════════════════════════════════════
    SMOOTH PAGE TRANSITIONS
    ═══════════════════════════════════════════════════════════ */
@@ -887,47 +811,6 @@ details > p {
   }
 }
 
-/* ═══════════════════════════════════════════════════════════
-   BACKGROUND GRADIENT MOUSEOVER EFFECT
-   ═══════════════════════════════════════════════════════════ */
-
-/* Global gradient glow that follows mouse on page background */
-.mouse-gradient-bg {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0;
-  transition: opacity 0.6s var(--ease-out-expo);
-  background: radial-gradient(
-    600px circle at var(--mouse-x, 50vw) var(--mouse-y, 50vh),
-    rgba(111, 168, 255, 0.06),
-    transparent 50%
-  );
-}
-
-.mouse-gradient-bg.active {
-  opacity: 1;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   PARALLAX SCROLL EFFECTS
-   ═══════════════════════════════════════════════════════════ */
-
-/* Parallax background images */
-[data-parallax],
-.parallax-bg {
-  will-change: transform;
-  transform: translateY(var(--parallax-y, 0));
-  transition: transform 0.1s linear;
-}
-
-/* Section background images with parallax */
-section [style*="background-image"],
-section .bg-cover {
-  transition: background-position 0.1s linear;
-}
-
 /* Label float animation for inputs */
 .label-float {
   transition: all 0.3s var(--ease-out-expo);
@@ -942,108 +825,21 @@ textarea:not(:placeholder-shown) ~ .label-float {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   MOBILE RESPONSIVENESS - PREMIUM FEEL
+   MOBILE & ACCESSIBILITY
    ═══════════════════════════════════════════════════════════ */
 
-/* Touch-friendly tap targets */
-@media (max-width: 900px) {
-  button,
-  a,
-  [role="button"] {
-    min-height: 44px;
-    min-width: 44px;
-  }
-
-  /* Disable hover effects on touch devices for cleaner interaction */
-  @media (hover: none) {
-    .hover-lift:hover,
-    .hover-glow:hover,
-    .glass-hover-gradient:hover {
-      transform: none;
-      box-shadow: inherit;
-    }
-  }
+body {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
-/* Mobile-specific smooth scrolling */
-@media (max-width: 900px) {
-  html {
-    scroll-padding-top: 100px;
-  }
-
-  /* Improve text readability on small screens */
-  body {
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
-  }
-
-  /* AGGRESSIVE overflow prevention on mobile */
-  html,
-  body {
-    overflow-x: hidden !important;
-    max-width: 100vw !important;
-    width: 100vw !important;
-  }
-
-  /* Prevent horizontal overflow on all elements */
-  .container,
-  .container-narrow,
-  section,
-  header,
-  footer,
-  main,
-  article,
-  aside,
-  nav {
-    overflow-x: hidden !important;
-    max-width: 100vw !important;
-  }
-
-  /* Fix common overflow culprits */
-  .grid,
-  .flex,
-  [class*="grid-cols"],
-  [class*="flex-"] {
-    max-width: 100%;
-  }
-
-  /* Ensure images and media don't overflow */
-  img,
-  video,
-  iframe,
-  svg {
-    max-width: 100%;
-    height: auto;
-  }
-
-  /* Hide horizontal scrollbars completely */
-  ::-webkit-scrollbar:horizontal {
-    display: none;
-    height: 0;
-  }
-
-  /* Contain scrolling marquees */
-  .animate-scroll {
-    contain: paint;
-  }
-
-  /* Ensure parallax and fixed elements don't overflow */
-  [style*="position: fixed"],
-  [style*="position:fixed"],
-  .fixed {
-    max-width: 100vw;
-    overflow-x: hidden;
-  }
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
 }
 
-/* Premium mobile typography adjustments */
-@media (max-width: 480px) {
-  /* Tighter letter-spacing on mobile for better readability */
-  .serif {
-    letter-spacing: -0.015em;
-  }
-
-  /* Ensure inputs don't zoom on iOS */
+/* Inputs under 16px make iOS Safari zoom the page on focus */
+@media (max-width: 600px) {
   input,
   textarea,
   select {
@@ -1051,324 +847,37 @@ textarea:not(:placeholder-shown) ~ .label-float {
   }
 }
 
-/* Safe area handling for notched devices */
-@supports (padding: max(0px)) {
-  .container,
-  .container-narrow {
-    padding-left: max(clamp(20px, 4vw, 56px), env(safe-area-inset-left));
-    padding-right: max(clamp(20px, 4vw, 56px), env(safe-area-inset-right));
+/* Respect notches */
+.container,
+.container-narrow {
+  padding-left: max(clamp(20px, 4vw, 56px), env(safe-area-inset-left));
+  padding-right: max(clamp(20px, 4vw, 56px), env(safe-area-inset-right));
+}
+
+/* No hover lift on touch screens: it sticks after a tap */
+@media (hover: none) {
+  .hover-lift:hover,
+  .hover-glow:hover,
+  .glass-hover-gradient:hover {
+    transform: none;
   }
 }
 
-/* Mobile animation performance optimizations */
+:focus-visible {
+  outline: 2px solid rgba(111, 168, 255, 0.7);
+  outline-offset: 2px;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-  }
-}
-
-/* High contrast mode support */
-@media (prefers-contrast: high) {
-  .glass-bg,
-  .glass-bg-2 {
-    background: rgba(255, 255, 255, 0.15);
-  }
-
-  .glass-border {
-    border-color: rgba(255, 255, 255, 0.3);
-  }
-}
-
-/* Mobile card interaction feedback */
-@media (max-width: 900px) {
-  .hover-lift:active,
-  .glass-hover-gradient:active {
-    transform: scale(0.98);
-    transition-duration: 0.1s;
-  }
-}
-
-/* Prevent text selection on interactive elements for cleaner mobile UX */
-button,
-[role="button"],
-.no-select {
-  -webkit-user-select: none;
-  user-select: none;
-  -webkit-tap-highlight-color: transparent;
-}
-
-/* Mobile-optimized focus states */
-@media (max-width: 900px) {
-  button:focus-visible,
-  a:focus-visible,
-  input:focus-visible,
-  textarea:focus-visible,
-  select:focus-visible {
-    outline: 2px solid rgba(111, 168, 255, 0.6);
-    outline-offset: 2px;
-  }
-}
-
-/* Premium scroll behavior */
-@media (max-width: 600px) {
-  /* Smoother momentum scrolling on iOS */
-  * {
-    -webkit-overflow-scrolling: touch;
-  }
-}
-
-/* ═══════════════════════════════════════════════════════════
-   MOBILE DESIGN - PREMIUM FEEL & BETTER SPACING
-   ═══════════════════════════════════════════════════════════ */
-
-/* Tablet breakpoint (max-width: 900px) */
-@media (max-width: 900px) {
-  /* Section spacing - generous vertical rhythm */
-  section {
-    padding-top: 72px !important;
-    padding-bottom: 72px !important;
-  }
-
-  /* Better typography scale */
-  h1 {
-    font-size: clamp(32px, 8vw, 48px) !important;
-    line-height: 1.1 !important;
-    margin-bottom: 20px !important;
-  }
-
-  h2 {
-    font-size: clamp(28px, 6vw, 40px) !important;
-    line-height: 1.12 !important;
-    margin-bottom: 16px !important;
-  }
-
-  h3 {
-    font-size: clamp(20px, 4vw, 28px) !important;
-    line-height: 1.2 !important;
-    margin-bottom: 12px !important;
-  }
-
-  /* Paragraph spacing */
-  p {
-    margin-bottom: 16px;
-    line-height: 1.65;
-  }
-
-  /* Better button sizing */
-  .btn, button[class*="Button"] {
-    padding: 14px 24px !important;
-    font-size: 15px !important;
-  }
-
-  /* Card improvements */
-  .glass, [class*="Glass"] {
-    padding: 24px !important;
-    border-radius: 20px !important;
-  }
-
-  /* Grid improvements */
-  .grid {
-    gap: 20px !important;
-  }
-
-  /* Container breathing room */
-  .container,
-  .container-narrow {
-    padding-left: 20px !important;
-    padding-right: 20px !important;
-  }
-
-  /* Eyebrow text */
-  .eyebrow {
-    font-size: 10px !important;
-    letter-spacing: 0.15em !important;
-    margin-bottom: 12px !important;
-  }
-
-  /* Better flex gaps */
-  .flex {
-    gap: 16px;
-  }
-}
-
-/* Mobile breakpoint (max-width: 600px) */
-@media (max-width: 600px) {
-  /* Section spacing - clean and breathable */
-  section {
-    padding-top: 56px !important;
-    padding-bottom: 56px !important;
-  }
-
-  /* Tighter but readable typography */
-  h1 {
-    font-size: clamp(28px, 9vw, 36px) !important;
-    margin-bottom: 16px !important;
-  }
-
-  h2 {
-    font-size: clamp(24px, 7vw, 32px) !important;
-    margin-bottom: 14px !important;
-  }
-
-  h3 {
-    font-size: clamp(18px, 5vw, 24px) !important;
-    margin-bottom: 10px !important;
-  }
-
-  /* Card adjustments */
-  .glass, [class*="Glass"] {
-    padding: 20px !important;
-    border-radius: 16px !important;
-  }
-
-  /* Grid gaps */
-  .grid {
-    gap: 16px !important;
-  }
-
-  /* Container padding */
-  .container,
-  .container-narrow {
-    padding-left: 16px !important;
-    padding-right: 16px !important;
-  }
-
-  /* Compact sections (logo strips, etc.) */
-  section.py-16,
-  section[class*="py-16"] {
-    padding-top: 40px !important;
-    padding-bottom: 40px !important;
-  }
-}
-
-/* Extra small screens (max-width: 480px) */
-@media (max-width: 480px) {
-  /* Compact section spacing */
-  section {
-    padding-top: 48px !important;
-    padding-bottom: 48px !important;
-  }
-
-  /* Tighter typography */
-  h1 {
-    font-size: clamp(26px, 8vw, 32px) !important;
-    margin-bottom: 14px !important;
-  }
-
-  h2 {
-    font-size: clamp(22px, 6.5vw, 28px) !important;
-    margin-bottom: 12px !important;
-  }
-
-  /* Smaller cards */
-  .glass, [class*="Glass"] {
-    padding: 16px !important;
-    border-radius: 14px !important;
-  }
-
-  /* Tighter grids */
-  .grid {
-    gap: 12px !important;
-  }
-
-  /* Container edge padding */
-  .container,
-  .container-narrow {
-    padding-left: 14px !important;
-    padding-right: 14px !important;
-  }
-
-  /* Better button sizing for thumbs */
-  .btn, button[class*="Button"] {
-    padding: 12px 20px !important;
-    font-size: 14px !important;
-  }
-
-  /* Compact logo strips */
-  section.py-16,
-  section[class*="py-16"] {
-    padding-top: 32px !important;
-    padding-bottom: 32px !important;
-  }
-
-  /* Eyebrow adjustments */
-  .eyebrow {
-    font-size: 9px !important;
-    letter-spacing: 0.12em !important;
-  }
-}
-
-/* ═══════════════════════════════════════════════════════════
-   MOBILE SPECIFIC COMPONENT FIXES
-   ═══════════════════════════════════════════════════════════ */
-
-@media (max-width: 600px) {
-  /* Hero section adjustments */
-  header[id="top"] {
-    padding-top: 100px !important;
-    padding-bottom: 48px !important;
-    min-height: auto !important;
-  }
-
-  /* Service cards */
-  [class*="ServiceCard"] {
-    padding: 20px !important;
-  }
-
-  /* FAQ items */
-  details {
-    padding: 16px !important;
-  }
-
-  details summary {
-    font-size: 15px !important;
-    padding-right: 32px !important;
-  }
-
-  /* Testimonial cards */
-  [class*="testimonial"], [class*="Testimonial"] {
-    padding: 20px !important;
-  }
-
-  /* Footer spacing */
-  footer {
-    padding-top: 48px !important;
-    padding-bottom: 32px !important;
-  }
-
-  /* Form elements */
-  input, textarea, select {
-    padding: 14px 16px !important;
-    font-size: 16px !important;
-    border-radius: 12px !important;
-  }
-
-  /* Chip/tag elements */
-  [class*="Chip"], .chip {
-    padding: 8px 14px !important;
-    font-size: 12px !important;
-  }
-}
-
-@media (max-width: 480px) {
-  /* Extra compact hero */
-  header[id="top"] {
-    padding-top: 90px !important;
-    padding-bottom: 40px !important;
-  }
-
-  /* Smaller form elements */
-  input, textarea, select {
-    padding: 12px 14px !important;
-  }
-
-  /* Compact chips */
-  [class*="Chip"], .chip {
-    padding: 6px 12px !important;
-    font-size: 11px !important;
   }
 }

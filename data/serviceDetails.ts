@@ -17,7 +17,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Custom Website Development",
     tagline: "Built for your business. Not from a template.",
     description: "Every business is different — your website should be too. I build fully custom websites from scratch, tailored to your brand, your audience, and your goals. No templates, no shortcuts, no compromise on quality.",
-    image: "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1600&q=80",
     tags: ["React", "Next.js", "Custom Design", "Responsive"],
     whatYouGet: [
       "Fully custom design (no page builders or templates)",
@@ -82,7 +82,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Next.js Development Services",
     tagline: "The framework that makes your site fast, SEO-friendly, and future-proof.",
     description: "Next.js is the gold standard for modern web development — and I've been building with it for years. Whether you need a marketing site, SaaS product, or complex web app, I deliver Next.js solutions that are fast, scalable, and built to rank.",
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=80",
     tags: ["Next.js 14+", "React", "TypeScript", "SSR"],
     whatYouGet: [
       "App Router or Pages Router — whichever fits your project",
@@ -148,7 +148,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "React Development Services",
     tagline: "Scalable, interactive UIs built the right way.",
     description: "React is at the core of everything I build. I write component-driven, typed, performant React code that's clean enough for your team to maintain and scalable enough to grow with your product.",
-    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1600&q=80",
     tags: ["React 18", "TypeScript", "Components", "Hooks"],
     whatYouGet: [
       "Component architecture design",
@@ -209,7 +209,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "E-Commerce Development",
     tagline: "Online stores that look great and actually convert.",
     description: "Building an online store isn't just about displaying products. I build e-commerce solutions optimized for conversions, fast page loads, and a smooth checkout experience using Shopify, WooCommerce, or custom Next.js implementations.",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=1600&q=80",
     tags: ["Shopify", "WooCommerce", "Stripe", "E-Commerce"],
     whatYouGet: [
       "Product catalog and inventory management",
@@ -271,7 +271,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "SEO-Focused Web Development",
     tagline: "Built to rank on Google from day one.",
     description: "Every website I build has SEO baked in from the start — not as an afterthought. Clean code, proper markup, Core Web Vitals optimization, and technical SEO that gives Google everything it needs to rank your site.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80",
     tags: ["SEO", "Technical SEO", "Schema Markup", "Core Web Vitals"],
     whatYouGet: [
       "Semantic HTML and proper heading hierarchy",
@@ -333,7 +333,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Performance Optimization",
     tagline: "Cut load times, improve Core Web Vitals, and give your users a faster experience.",
     description: "Slow websites cost money. Every 100ms delay can reduce conversions. I audit your site, identify bottlenecks, and optimize it until your Lighthouse score hits 90+.",
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=80",
     tags: ["Performance", "Optimization", "Core Web Vitals", "Lighthouse"],
     whatYouGet: [
       "Lighthouse performance audit",
@@ -395,7 +395,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Website Maintenance & Support",
     tagline: "Your site stays updated, secure, and running smoothly.",
     description: "Launch day isn't the end — it's the beginning. I provide ongoing maintenance, security updates, performance monitoring, and support so you can focus on your business, not your website.",
-    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80",
     tags: ["Maintenance", "Support", "Security", "Updates"],
     whatYouGet: [
       "Monthly security updates and patches",
@@ -457,7 +457,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Full-Stack Web Application",
     tagline: "From database to UI — I build and connect the whole stack.",
     description: "Some projects need more than a frontend. I design and build full-stack web applications — handling the database, server logic, API design, and React-based UI from a single point of accountability.",
-    image: "https://images.unsplash.com/photo-1516534775068-bb57e5c42bb4?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1516534775068-bb57e5c42bb4?auto=format&fit=crop&w=1600&q=80",
     tags: ["Full-Stack", "Node.js", "Database", "API Design"],
     whatYouGet: [
       "Frontend: React or Next.js with TypeScript",
@@ -519,7 +519,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "AI Integration for Websites",
     tagline: "Add AI-powered features — chatbots, recommendations, generation — to your product.",
     description: "AI is no longer a futuristic feature — it's practical. I integrate AI into your website for customer support chatbots, product recommendations, content generation, and more using OpenAI, Anthropic, and other APIs.",
-    image: "https://images.unsplash.com/photo-1677442d019cecf3da3b5e4e6fa24f0f?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1677442d019cecf3da3b5e4e6fa24f0f?auto=format&fit=crop&w=1600&q=80",
     tags: ["AI", "OpenAI", "Chatbots", "Automation"],
     whatYouGet: [
       "AI chatbot (customer support, lead qualification)",
@@ -581,7 +581,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Landing Page Development",
     tagline: "One page. One goal. Maximum conversions.",
     description: "A landing page is the most focused investment you can make in your web presence. I build landing pages engineered for one outcome — converting your visitors into leads, signups, or sales.",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=1600&q=80",
     tags: ["Landing Pages", "Conversion", "Ads", "Campaigns"],
     whatYouGet: [
       "Single-goal page architecture",
@@ -642,7 +642,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Website Redesign",
     tagline: "Modernize your outdated site without losing your SEO rankings or existing traffic.",
     description: "Your website is outdated and losing you customers. A redesign can breathe new life into your online presence — but only if done right. I redesign sites while preserving SEO rankings and redirecting traffic properly.",
-    image: "https://images.unsplash.com/photo-1554115176-81342ee5ff30?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1554115176-81342ee5ff30?auto=format&fit=crop&w=1600&q=80",
     tags: ["Redesign", "Migration", "SEO Preservation", "Modern Stack"],
     whatYouGet: [
       "Full site audit and competitive analysis",
@@ -704,7 +704,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "API Integration Services",
     tagline: "Connect your platform to any third-party service — cleanly and reliably.",
     description: "Your website doesn't exist in isolation. I integrate it with third-party APIs — payment processors, email services, CRM systems, analytics platforms, and more — seamlessly.",
-    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=1600&q=80",
     tags: ["API Integration", "Third-party Services", "Webhooks", "Automation"],
     whatYouGet: [
       "Integration with Stripe, PayPal, or other payment processors",
@@ -766,7 +766,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Shopify Development",
     tagline: "Fast, beautiful Shopify stores that sell.",
     description: "Shopify is a powerful e-commerce platform. I build custom Shopify themes and apps tailored to your brand, optimized for conversions and SEO.",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=1600&q=80",
     tags: ["Shopify", "E-Commerce", "Liquid", "App Development"],
     whatYouGet: [
       "Custom Shopify theme development",
@@ -828,7 +828,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "WordPress Development",
     tagline: "Powerful, flexible WordPress sites when you need simplicity.",
     description: "WordPress powers a third of the web for good reason. I build custom WordPress sites optimized for performance and SEO, often faster than you'd expect.",
-    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=1600&q=80",
     tags: ["WordPress", "PHP", "Plugins", "Themes"],
     whatYouGet: [
       "Custom WordPress theme development",
@@ -890,7 +890,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Headless CMS Development",
     tagline: "Separate your content from your presentation for maximum flexibility.",
     description: "Headless CMS gives you content management flexibility without the limitations of traditional CMS. I integrate Sanity, Contentlayer, or similar with your Next.js or React frontend.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80",
     tags: ["Headless CMS", "Sanity", "Contentlayer", "API-driven"],
     whatYouGet: [
       "Headless CMS setup (Sanity, Contentlayer, etc.)",
@@ -952,7 +952,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "UI/UX Frontend Development",
     tagline: "Beautiful, accessible, performant user interfaces.",
     description: "Great design means nothing without great implementation. I build pixel-perfect UIs with React and Next.js, focusing on accessibility, animation, and user experience.",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1600&q=80",
     tags: ["Frontend", "UI/UX", "Accessibility", "Animation"],
     whatYouGet: [
       "Pixel-perfect design implementation",
@@ -1014,7 +1014,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Business Website Development",
     tagline: "Professional websites that convert visitors into clients.",
     description: "Every business needs a professional online presence. I build business websites designed to establish trust, communicate value, and turn visitors into leads or customers.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80",
     tags: ["Business", "Marketing", "Lead Generation", "Trust"],
     whatYouGet: [
       "Professional business site design",
@@ -1076,7 +1076,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Startup Website Development",
     tagline: "Credible, fast web presence for growing startups.",
     description: "Startups need web presence fast and affordable. I build lean, credible startup websites optimized for attracting investors, customers, and team members.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80",
     tags: ["Startups", "MVP", "Growth", "Bootstrap"],
     whatYouGet: [
       "Landing page or full website",
@@ -1138,7 +1138,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Conversion-Focused Web Design",
     tagline: "Design every page to drive one specific outcome.",
     description: "Most websites are built for looks, not results. I design specifically for conversions — every color, button, and word is placed to maximize the desired action.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80",
     tags: ["CRO", "Conversion", "Design", "Psychology"],
     whatYouGet: [
       "Conversion psychology analysis",
@@ -1200,7 +1200,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Responsive Website Development",
     tagline: "Perfect on desktop, tablet, and mobile. Every time.",
     description: "Over 60% of web traffic is mobile. I build responsive websites that work beautifully on all devices, from large desktop monitors to small smartphones.",
-    image: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1600&q=80",
     tags: ["Responsive Design", "Mobile-First", "Cross-device", "Adaptive"],
     whatYouGet: [
       "Mobile-first design approach",
@@ -1262,7 +1262,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Technical SEO Optimization",
     tagline: "Fix the foundations Google looks at before any content.",
     description: "Technical SEO is the foundation of any SEO strategy. I audit and optimize your site's technical infrastructure so Google can crawl, index, and rank it properly.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80",
     tags: ["Technical SEO", "Core Web Vitals", "Crawlability", "Indexing"],
     whatYouGet: [
       "XML sitemap and robots.txt optimization",
@@ -1324,7 +1324,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Custom Dashboard Development",
     tagline: "Data visualization and management tools built for your business.",
     description: "Dashboards are powerful tools for understanding your business. I build custom dashboards to visualize data, track KPIs, and manage operations — all in one place.",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1460925895917-adf4e05cde2a?auto=format&fit=crop&w=1600&q=80",
     tags: ["Dashboard", "Data Visualization", "Analytics", "Management"],
     whatYouGet: [
       "Custom dashboard design tailored to your KPIs",
@@ -1386,7 +1386,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Admin Panel Development",
     tagline: "Manage your content and business from a powerful admin interface.",
     description: "Every SaaS or web app needs an admin panel. I build custom admin interfaces for managing users, content, settings, and operations — powerful and intuitive.",
-    image: "https://images.unsplash.com/photo-1516534775068-bb57e5c42bb4?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1516534775068-bb57e5c42bb4?auto=format&fit=crop&w=1600&q=80",
     tags: ["Admin Panel", "Management", "CRUD", "Backend"],
     whatYouGet: [
       "User and role management",
@@ -1448,7 +1448,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Portfolio Website Development",
     tagline: "Showcase your work and attract clients or employers.",
     description: "Your portfolio is your resume on the web. I build portfolio websites that showcase your best work, tell your story, and make a strong impression on potential clients or employers.",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1600&q=80",
     tags: ["Portfolio", "Showcase", "Case Studies", "Personal Brand"],
     whatYouGet: [
       "Professional portfolio design",
@@ -1510,7 +1510,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Personal Brand Website",
     tagline: "Build your authority and stand out in your field.",
     description: "Your personal website is your digital home. I help you build a professional online presence that establishes authority, builds your audience, and opens opportunities.",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1600&q=80",
     tags: ["Personal Brand", "Authority", "Content", "Thought Leadership"],
     whatYouGet: [
       "Professional brand identity",
@@ -1572,7 +1572,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Speed Optimization & Core Web Vitals",
     tagline: "90+ Lighthouse score, every time. Fast websites rank higher and convert better.",
     description: "Page speed is a ranking factor and a conversion factor. I obsessively optimize every byte, every image, and every script to get your Lighthouse score to 90+.",
-    image: "https://images.unsplash.com/photo-1523994005018-02e83b00c207?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1523994005018-02e83b00c207?auto=format&fit=crop&w=1600&q=80",
     tags: ["Speed", "Performance", "Optimization", "Core Web Vitals"],
     whatYouGet: [
       "Comprehensive speed audit",
@@ -1634,7 +1634,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Modern Web Animation & Interactive UI",
     tagline: "Smooth animations and interactions that delight users and showcase your brand.",
     description: "Animation isn't just for show — it guides users, builds trust, and makes sites memorable. I build smooth, performant animations using Framer Motion and modern CSS.",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1600&q=80",
     tags: ["Animation", "Framer Motion", "Interaction", "Micro-interactions"],
     whatYouGet: [
       "Page transition animations",
@@ -1696,7 +1696,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Web Application UI Development",
     tagline: "Complex, scalable UIs for demanding web applications.",
     description: "Web applications require more than a pretty design — they need intuitive UIs that scale with complexity. I build robust, accessible application UIs using React and modern patterns.",
-    image: "https://images.unsplash.com/photo-1560264357-8d9766bed4ad?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1560264357-8d9766bed4ad?auto=format&fit=crop&w=1600&q=80",
     tags: ["Web App", "UI", "Scalable", "Complex"],
     whatYouGet: [
       "Component library and design system",
@@ -1758,7 +1758,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Custom PHP Development",
     tagline: "Powerful backend systems built with PHP when you need them.",
     description: "PHP powers a large part of the web. When PHP is the right tool for your project, I build clean, modern PHP applications with current best practices.",
-    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=1600&q=80",
     tags: ["PHP", "Backend", "REST API", "Custom Systems"],
     whatYouGet: [
       "Modern PHP development (PHP 8+)",
@@ -1820,7 +1820,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Freelance Web Developer for Hire",
     tagline: "Flexible, on-demand web development without the agency overhead.",
     description: "Need an extra pair of hands on your development team? I work as a freelance developer for hire — flexible hours, no long-term contracts, project-based or retainer options available.",
-    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1517694712202-14819c9cb5c7?auto=format&fit=crop&w=1600&q=80",
     tags: ["Freelance", "Hourly", "Retainer", "Flexible"],
     whatYouGet: [
       "Flexible engagement model (hourly, project, retainer)",
@@ -1886,7 +1886,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Business Email Setup",
     tagline: "Professional email addresses on your domain — configured correctly the first time.",
     description: "Nothing says 'amateur' like a gmail.com business email. I set up professional email addresses on your domain with proper DNS records, spam protection, and deliverability optimization. Whether you choose Zoho, Google Workspace, or cPanel email, I'll configure it right.",
-    image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=1600&q=80",
     tags: ["Email", "DNS", "Setup", "Professional"],
     whatYouGet: [
       "Email accounts on your domain (you@yourdomain.com)",
@@ -1952,7 +1952,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Email Troubleshooting",
     tagline: "Can't send? Can't receive? Emails going to spam? I'll fix it.",
     description: "Email problems are frustrating and can cost you business. Whether emails are bouncing, going to spam, not arriving, or authentication is failing — I diagnose and fix the issue quickly so you can get back to work.",
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&q=80",
     tags: ["Email", "Troubleshooting", "Deliverability", "Fix"],
     whatYouGet: [
       "Complete email system diagnosis",
@@ -2018,7 +2018,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Zoho Mail Setup",
     tagline: "Free or paid Zoho Mail — properly configured with your domain.",
     description: "Zoho Mail offers professional email hosting with a generous free tier. I set up Zoho Mail with your domain, configure all DNS records for optimal deliverability, and ensure everything works perfectly across all your devices.",
-    image: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=1600&q=80",
     tags: ["Zoho", "Email", "Free", "Business"],
     whatYouGet: [
       "Zoho Mail account setup (free tier: 5 users, paid: unlimited)",
@@ -2084,7 +2084,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Google Workspace Setup",
     tagline: "Gmail for your business — professional email with Google's reliability.",
     description: "Google Workspace (formerly G Suite) gives you Gmail, Drive, Calendar, and Meet on your own domain. I handle the complete setup — domain verification, DNS configuration, user creation, and email client setup — so you get the power of Google with your professional domain.",
-    image: "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&fit=crop&w=1600&q=80",
     tags: ["Google", "Gmail", "Workspace", "Business"],
     whatYouGet: [
       "Google Workspace account setup and domain verification",
@@ -2150,7 +2150,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "cPanel Email Troubleshooting",
     tagline: "cPanel email issues fixed — DNS, delivery, spam filters, quotas.",
     description: "cPanel email can be frustrating when it breaks. Emails not sending, not receiving, going to spam, quota issues, authentication failures — I diagnose and fix cPanel email problems quickly so your business communication keeps flowing.",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80",
     tags: ["cPanel", "Email", "Troubleshooting", "Hosting"],
     whatYouGet: [
       "Complete cPanel email diagnosis",
@@ -2216,7 +2216,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Website Troubleshooting",
     tagline: "Site down? Errors? Slow loading? I diagnose and fix web issues fast.",
     description: "Website problems cost you visitors and revenue. Whether your site is completely down, showing errors, loading slowly, or behaving strangely — I diagnose the root cause and fix it quickly. No generic advice, just solutions.",
-    image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1600&q=80",
     tags: ["Website", "Troubleshooting", "Debugging", "Fix"],
     whatYouGet: [
       "Complete website diagnosis",
@@ -2282,7 +2282,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Tech Strategy & Consulting",
     tagline: "Prevent expensive mistakes before a single line of code is written.",
     description: "Not ready to build yet? I help founders and teams make the right technical decisions upfront — from choosing between Next.js, WordPress, or Shopify, to reviewing existing architecture, auditing code performance, and creating technical roadmaps. Clear, jargon-free advice that saves you thousands in wrong turns.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2400&q=80",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80",
     tags: ["Consulting", "Tech Strategy", "Architecture", "Code Review"],
     whatYouGet: [
       "Architecture & Tech Stack Audits — choose the right framework for your goals",
@@ -2349,7 +2349,7 @@ export const defaultServiceDetail: ServiceDetail = {
   title: "Service Details",
   tagline: "Professional web development service",
   description: "Get in touch for more details about this service.",
-  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=2400&q=80",
+  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80",
   tags: ["Web Development", "Custom Solutions"],
   whatYouGet: [
     "Professional development",

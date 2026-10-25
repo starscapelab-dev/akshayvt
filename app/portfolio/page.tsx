@@ -65,7 +65,7 @@ export default function PortfolioPage() {
               &nbsp;&nbsp;{projects.length}+ projects shipped
             </div>
 
-            <h1 className="serif text-[clamp(48px,6vw,72px)] leading-[1.0] tracking-[-.02em] m-0 mb-6">
+            <h1 className="serif text-[clamp(36px,6vw,72px)] leading-[1.0] tracking-[-.02em] m-0 mb-6">
               Work that speaks <em className="italic text-ink-2">for itself.</em>
             </h1>
 
@@ -166,7 +166,7 @@ export default function PortfolioPage() {
           className="absolute inset-0 z-0 bg-cover bg-center"
           style={{
             background:
-              "linear-gradient(180deg, var(--bg) 0%, rgba(6,7,10,.55) 25%, rgba(6,7,10,.6) 75%, var(--bg) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=80')",
+              "linear-gradient(180deg, var(--bg) 0%, rgba(6,7,10,.55) 25%, rgba(6,7,10,.6) 75%, var(--bg) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80')",
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
@@ -178,7 +178,7 @@ export default function PortfolioPage() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent shadow-[0_0_12px_#6FA8FF]" />
               &nbsp;&nbsp;Ready to build?
             </div>
-            <h2 className="serif text-[clamp(38px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
+            <h2 className="serif text-[clamp(30px,5vw,56px)] leading-[1.06] tracking-tight m-0 mb-5">
               Let's create something <em className="italic text-ink-2">worth showing.</em>
             </h2>
             <p className="text-[clamp(17px,1.6vw,21px)] leading-[1.5] text-ink-2 mb-8">

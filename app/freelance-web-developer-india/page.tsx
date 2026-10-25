@@ -48,7 +48,7 @@ export default function IndiaPage() {
           </>
         }
         lede="I serve Indian startups, small businesses, and entrepreneurs across major metros and beyond. Affordable, direct developer pricing. No agency markup. Just clean code, fast sites, and genuine partnership."
-        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=2400&q=80"
+        backgroundImage="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=80"
       />
 
       <section className="py-20">
