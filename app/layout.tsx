@@ -116,7 +116,7 @@ const jsonLd = {
       "@id": "https://www.akshayvt.com/#person",
       name: "Akshay V T",
       url: "https://www.akshayvt.com",
-      image: "https://www.akshayvt.com/akshay-vt.jpg",
+      image: "https://www.akshayvt.com/AKSHAY-VT.webp",
       sameAs: [
         "https://linkedin.com/in/akshayvt",
         "https://github.com/akshayvt",
