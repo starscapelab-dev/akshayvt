@@ -189,7 +189,7 @@ export default function AboutPage() {
             >
               {/* Profile Image */}
               <img
-                src="https://haziex.com/wp-content/uploads/2024/09/akshay-haziex.png"
+               src="/AKSHAY-VT.webp"
                 alt="Akshay V T - Freelance Web Developer"
                 className="absolute inset-0 w-full h-full object-cover object-top"
               />
